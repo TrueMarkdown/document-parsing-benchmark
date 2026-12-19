@@ -1,0 +1,5837 @@
+[
+  {
+    "file": "legal-001.pdf",
+    "index": 106,
+    "path": "full_contract_pdf/Part_III/Affiliate Agreement/GULFSOUTHMEDICALSUPPLYINC_12_24_1997-EX-4-AFFILIATE AGREEMENT.PDF",
+    "sha256": "a4a646e9e36567c91424c29b05790d04b780df57f05342758f4a63e2b2bdbeef",
+    "questions": [
+      2,
+      0,
+      7,
+      1
+    ]
+  },
+  {
+    "file": "legal-002.pdf",
+    "index": 374,
+    "path": "full_contract_pdf/Part_I/Affiliate_Agreements/CybergyHoldingsInc_20140520_10-Q_EX-10.27_8605784_EX-10.27_Affiliate Agreement.pdf",
+    "sha256": "5ff941d3f3f1b098af57818d5b78fb6226a9f2abe6e910f6e22cdaab95a4f3bd",
+    "questions": [
+      2,
+      3,
+      1,
+      5
+    ]
+  },
+  {
+    "file": "legal-003.pdf",
+    "index": 435,
+    "path": "full_contract_pdf/Part_III/Agency Agreements/BANUESTRAFINANCIALCORP_09_08_2006-EX-10.16-AGENCY AGREEMENT.PDF",
+    "sha256": "7ce2c3beb03ac5ef977cb9b40a7af66b4fc17cb56fbeeb83e4aea3416f4f121d",
+    "questions": [
+      2,
+      3,
+      4,
+      1
+    ]
+  },
+  {
+    "file": "legal-004.pdf",
+    "index": 185,
+    "path": "full_contract_pdf/Part_I/Co_Branding/TomOnlineInc_20060501_20-F_EX-4.46_749700_EX-4.46_Co-Branding Agreement.pdf",
+    "sha256": "79d7376a8d3961ab2e72632a919735da62e4bdc1d30aaf573ed24479980b7611",
+    "questions": [
+      2,
+      3,
+      1,
+      5
+    ]
+  },
+  {
+    "file": "legal-005.pdf",
+    "index": 275,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/XENCORINC_10_25_2013-EX-10.24-COLLABORATION AGREEMENT (3).PDF",
+    "sha256": "10172f8495c5b012a66ddb118df6db1877c3db55de9a62529e88f90fcdf644bc",
+    "questions": [
+      4,
+      7,
+      23,
+      16
+    ]
+  },
+  {
+    "file": "legal-006.pdf",
+    "index": 421,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/SPHERE3DCORP_06_24_2020-EX-10.12-CONSULTING AGREEMENT.PDF",
+    "sha256": "09e74a8f5e3e9a23f50b94a1844b2baebd3c381119dd0e849d2b1ca6c389002d",
+    "questions": [
+      2,
+      7,
+      6,
+      1
+    ]
+  },
+  {
+    "file": "legal-007.pdf",
+    "index": 177,
+    "path": "full_contract_pdf/Part_I/Development/PhasebioPharmaceuticalsInc_20200330_10-K_EX-10.21_12086810_EX-10.21_Development Agreement.pdf",
+    "sha256": "547717aded05b26b2828f9ca0f2ba2f5972c3e470f401aa1f3ec8ca50115aced",
+    "questions": [
+      0,
+      3,
+      10,
+      1
+    ]
+  },
+  {
+    "file": "legal-008.pdf",
+    "index": 493,
+    "path": "full_contract_pdf/Part_III/Distributor/BLACKBOXSTOCKSINC_08_05_2014-EX-10.1-DISTRIBUTOR AGREEMENT.PDF",
+    "sha256": "43cab0d1ffa2e85a560fb1b011d70a550c4e6b7895136ce05540e2f482b9598f",
+    "questions": [
+      2,
+      18,
+      21,
+      1
+    ]
+  },
+  {
+    "file": "legal-009.pdf",
+    "index": 156,
+    "path": "full_contract_pdf/Part_I/Endorsement/EcoScienceSolutionsInc_20171117_8-K_EX-10.1_10956472_EX-10.1_Endorsement Agreement.pdf",
+    "sha256": "ffe63f581a42b207da816789a35816689d053dc5481168d2ef011fa2a7ff680f",
+    "questions": [
+      2,
+      3,
+      9,
+      6
+    ]
+  },
+  {
+    "file": "legal-010.pdf",
+    "index": 274,
+    "path": "full_contract_pdf/Part_III/Endorsement Agreement/SPORTHALEYINC_09_29_1997-EX-10.2-10-ENDORSEMENT AGREEMENT.PDF",
+    "sha256": "0bf7db4f1b4daca1936acc06e669f43fc0c442a5b39b71af8199ee333e8de179",
+    "questions": [
+      0,
+      4,
+      25,
+      32
+    ]
+  },
+  {
+    "file": "legal-011.pdf",
+    "index": 335,
+    "path": "full_contract_pdf/Part_I/Franchise/SoupmanInc_20150814_8-K_EX-10.1_9230148_EX-10.1_Franchise Agreement1.pdf",
+    "sha256": "fabe82ff8946649d5ad789d0ec3028efdcafe1f57e3e503abd0e3067a246dfa0",
+    "questions": [
+      0,
+      4,
+      1,
+      5
+    ]
+  },
+  {
+    "file": "legal-012.pdf",
+    "index": 31,
+    "path": "full_contract_pdf/Part_III/Hosting/CORIOINC_07_20_2000-EX-10.5-LICENSE AND HOSTING AGREEMENT.PDF",
+    "sha256": "98c493b6aac332db7301762510c591168a6e7c2f6e2d8aac59ae7d713e4486b6",
+    "questions": [
+      18,
+      23,
+      6,
+      5
+    ]
+  },
+  {
+    "file": "legal-013.pdf",
+    "index": 159,
+    "path": "full_contract_pdf/Part_III/IP/JINGWEIINTERNATIONALLTD_10_04_2007-EX-10.7-INTELLECTUAL PROPERTY AGREEMENT.PDF",
+    "sha256": "83226499244bbc8261754af249560a56829f0504c983c65d8de7ba8f2f8d2c8a",
+    "questions": [
+      2,
+      18,
+      3,
+      1
+    ]
+  },
+  {
+    "file": "legal-014.pdf",
+    "index": 305,
+    "path": "full_contract_pdf/Part_I/Joint Venture/GALERATHERAPEUTICS,INC_02_14_2020-EX-99.A-JOINT FILING AGREEMENT.PDF",
+    "sha256": "0248be5b9cc65b03d4cada90de24ddc974d654521c2deda5ba0974086d986c46",
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "legal-015.pdf",
+    "index": 393,
+    "path": "full_contract_pdf/Part_III/Joint Venture _ Filing/MFAFINANCIAL,INC_07_06_2020-EX-99.D-JOINT FILING AGREEMENT.PDF",
+    "sha256": "a3f07b15f6ab32a6f46341d6d4d519b85257f8338ccfee73b0345e1b96712205",
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "legal-016.pdf",
+    "index": 327,
+    "path": "full_contract_pdf/Part_I/License_Agreements/LejuHoldingsLtd_20140121_DRS (on F-1)_EX-10.26_8473102_EX-10.26_Content License Agreement2.pdf",
+    "sha256": "dd3c95ae44f7becec76047c09939dfa4ecb1cab3cc26cd6634a6948108d4d3d4",
+    "questions": [
+      2,
+      0,
+      7,
+      1
+    ]
+  },
+  {
+    "file": "legal-017.pdf",
+    "index": 22,
+    "path": "full_contract_pdf/Part_III/Maintenance/ON2TECHNOLOGIES,INC_11_17_2006-EX-10.3-SUPPORT AND MAINTENANCE AGREEMENT.PDF",
+    "sha256": "aed863e352e4dc0d72d167a4e301a686b4d1343d3b25b356c2e13b9e57e8021f",
+    "questions": [
+      18,
+      4,
+      7,
+      1
+    ]
+  },
+  {
+    "file": "legal-018.pdf",
+    "index": 293,
+    "path": "full_contract_pdf/Part_I/Manufacturing/NeuroboPharmaceuticalsInc_20190903_S-4_EX-10.36_11802165_EX-10.36_Manufacturing Agreement_ Supply Agreement.pdf",
+    "sha256": "e2e4e4112c04c2ab1938845660e880c1335866edfc1dedd577e4171d4aec5398",
+    "questions": [
+      3,
+      4,
+      7,
+      1
+    ]
+  },
+  {
+    "file": "legal-019.pdf",
+    "index": 312,
+    "path": "full_contract_pdf/Part_III/Marketing/Reinsurance Group of America, Incorporated - A_R REMARKETING  AGREEMENT.PDF",
+    "sha256": "bf0a2a98584edf9e3ac99de9d5723736a18346d501dd5cfafb74391a409727de",
+    "questions": [
+      10,
+      4,
+      21,
+      40
+    ]
+  },
+  {
+    "file": "legal-020.pdf",
+    "index": 246,
+    "path": "full_contract_pdf/Part_I/Non_Compete_Non_Solicit/Quaker Chemical Corporation - NON COMPETITION AND NON SOLICITATION AGREEMENT.PDF",
+    "sha256": "aeb564e913c8b9fd9c966a00101db41f4d4d9c9eae12b08a3f4d3b67cde8f393",
+    "questions": [
+      2,
+      18,
+      0,
+      7
+    ]
+  },
+  {
+    "file": "legal-021.pdf",
+    "index": 41,
+    "path": "full_contract_pdf/Part_III/Outsourcing/NICELTD_06_26_2003-EX-4.5-OUTSOURCING AGREEMENT.PDF",
+    "sha256": "b455af1b80b329b2729d73782515bd363001ade886f4953dd27307f1304b2a4b",
+    "questions": [
+      2,
+      3,
+      30,
+      15
+    ]
+  },
+  {
+    "file": "legal-022.pdf",
+    "index": 480,
+    "path": "full_contract_pdf/Part_I/Promotion/VnueInc_20150914_8-K_EX-10.1_9259571_EX-10.1_Promotion Agreement.pdf",
+    "sha256": "1b714e036261180f8dced0853f50e554ade7c056e55a8fd2fb0ae94fc0193d72",
+    "questions": [
+      0,
+      4,
+      1,
+      19
+    ]
+  },
+  {
+    "file": "legal-023.pdf",
+    "index": 57,
+    "path": "full_contract_pdf/Part_III/Reseller/WORLDWIDESTRATEGIESINC_11_02_2005-EX-10-RESELLER AGREEMENT.PDF",
+    "sha256": "a509401f251726f012c7fd8f6606a9c32ee7e959258721936ed7aa4d72de9798",
+    "questions": [
+      2,
+      12,
+      0,
+      9
+    ]
+  },
+  {
+    "file": "legal-024.pdf",
+    "index": 17,
+    "path": "full_contract_pdf/Part_I/Service/IntegrityFunds_20200121_485BPOS_EX-99.E UNDR CONTR_11948727_EX-99.E UNDR CONTR_Service Agreement.pdf",
+    "sha256": "594765b113dee282b0daccfdf0e3402cce747d7012fb4ab9915382232fd1363a",
+    "questions": [
+      4,
+      7,
+      1,
+      5
+    ]
+  },
+  {
+    "file": "legal-025.pdf",
+    "index": 392,
+    "path": "full_contract_pdf/Part_III/Sponsorship/NATIONALPROCESSINGINC_07_18_1996-EX-10.4-SPONSORSHIP AGREEMENT.PDF",
+    "sha256": "59dd8c67733c0d9113c9beada57d3ad982b1d21bf29613e889923992020b9b61",
+    "questions": [
+      3,
+      4,
+      7,
+      6
+    ]
+  },
+  {
+    "file": "legal-026.pdf",
+    "index": 144,
+    "path": "full_contract_pdf/Part_I/Strategic Alliance/CHIPMOSTECHNOLOGIESBERMUDALTD_04_18_2016-EX-4.72-Strategic Alliance Agreement.PDF",
+    "sha256": "e2eccc20f6ccaba7f1c726fce35c43ff56f131d8b5192accbbee125391af8187",
+    "questions": [
+      2,
+      7,
+      1,
+      5
+    ]
+  },
+  {
+    "file": "legal-027.pdf",
+    "index": 107,
+    "path": "full_contract_pdf/Part_III/Supply/BELLRINGBRANDS,INC_02_07_2020-EX-10.18-MASTER SUPPLY AGREEMENT.PDF",
+    "sha256": "69d390bddb487ae1c1b504928d4935fe563ad870a0911d211f7961957160f830",
+    "questions": [
+      18,
+      7,
+      6,
+      1
+    ]
+  },
+  {
+    "file": "legal-028.pdf",
+    "index": 237,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Transportation/DYNAMEXINC_06_06_1996-EX-10.4-TRANSPORTATION SERVICES AGREEMENT.PDF",
+    "sha256": "9a043f22f7f177b9eac551a14fbf41e540d7e94b4404d1b902e8c881024d3776",
+    "questions": [
+      2,
+      11,
+      9,
+      1
+    ]
+  },
+  {
+    "file": "legal-029.pdf",
+    "index": 45,
+    "path": "full_contract_pdf/Part_I/Affiliate_Agreements/CreditcardscomInc_20070810_S-1_EX-10.33_362297_EX-10.33_Affiliate Agreement.pdf",
+    "sha256": "70e365473b45a7f2098ad2fd03cf87aeefd11137f22ce59d851cd4078b4d658a",
+    "questions": [
+      0,
+      3,
+      7,
+      1
+    ]
+  },
+  {
+    "file": "legal-030.pdf",
+    "index": 401,
+    "path": "full_contract_pdf/Part_III/Agency Agreements/BLUEHILLSBANCORP,INC_05_20_2014-EX-1.1-AGENCY AGREEMENT.PDF",
+    "sha256": "acb7c29dd7617cb1bd5b9c019f59cc3362fad4a5d7e320b8db2707b32069af62",
+    "questions": [
+      2,
+      3,
+      10,
+      21
+    ]
+  },
+  {
+    "file": "legal-031.pdf",
+    "index": 214,
+    "path": "full_contract_pdf/Part_I/Co_Branding/RaeSystemsInc_20001114_10-Q_EX-10.57_2631790_EX-10.57_Co-Branding Agreement.pdf",
+    "sha256": "3b073d177a5e9ce5e373faf9bec5219cfe0cf28196b3e99277c7cd65355b998d",
+    "questions": [
+      4,
+      1,
+      5,
+      19
+    ]
+  },
+  {
+    "file": "legal-032.pdf",
+    "index": 172,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/MACROGENICSINC_08_02_2013-EX-10-COLLABORATION AGREEMENT.PDF",
+    "sha256": "cc1844ccd1de23caf9ce14cdcd5886f9e0c67c60111f769864b75f81a324b44a",
+    "questions": [
+      0,
+      3,
+      1,
+      19
+    ]
+  },
+  {
+    "file": "legal-033.pdf",
+    "index": 377,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/PANDIONTHERAPEUTICSHOLDCOLLC_05_22_2020-EX-10.17-CONSULTING AGREEMENT.PDF",
+    "sha256": "a18e86a25dd42c4bf70c41ed605be33b4581c7669d730bfd2c61fc4ceffc086e",
+    "questions": [
+      2,
+      4,
+      13,
+      15
+    ]
+  },
+  {
+    "file": "legal-034.pdf",
+    "index": 152,
+    "path": "full_contract_pdf/Part_I/Development/EtonPharmaceuticalsInc_20191114_10-Q_EX-10.1_11893941_EX-10.1_Development Agreement.pdf",
+    "sha256": "713dd19746ead7a3f5f2d1d3f23b81c3beb3485eba8b267845fb76af7d53bee9",
+    "questions": [
+      18,
+      7,
+      9,
+      19
+    ]
+  },
+  {
+    "file": "legal-035.pdf",
+    "index": 85,
+    "path": "full_contract_pdf/Part_III/Distributor/NANOPHASETECHNOLOGIESCORP_11_01_2005-EX-99.1-DISTRIBUTOR AGREEMENT.PDF",
+    "sha256": "90539bb516e460cad3e45ba7886370c74402dfa1f56fcf5cb98dbb3a2646e9fd",
+    "questions": [
+      4,
+      7,
+      8,
+      1
+    ]
+  },
+  {
+    "file": "legal-036.pdf",
+    "index": 473,
+    "path": "full_contract_pdf/Part_I/Endorsement/NakedBrandGroupInc_20150731_POS AM (on S-1)_EX-10.75_9196027_EX-10.75_Endorsement Agreement.pdf",
+    "sha256": "1e23197c52f7df6560111b727fa7d4a56b83a9a520563f77c75149da84baadea",
+    "questions": [
+      2,
+      18,
+      0,
+      16
+    ]
+  },
+  {
+    "file": "legal-037.pdf",
+    "index": 358,
+    "path": "full_contract_pdf/Part_III/Endorsement Agreement/MOVADOGROUPINC_04_30_2003-EX-10.28-ENDORSEMENT AGREEMENT.PDF",
+    "sha256": "bc01d76828dcb07091729f25a769c379c80a28384874096df6bff985aeaf3ddc",
+    "questions": [
+      2,
+      7,
+      1,
+      32
+    ]
+  },
+  {
+    "file": "legal-038.pdf",
+    "index": 13,
+    "path": "full_contract_pdf/Part_I/Franchise/PfHospitalityGroupInc_20150923_10-12G_EX-10.1_9266710_EX-10.1_Franchise Agreement3.pdf",
+    "sha256": "ce9c45a3d9e12eea6f155dfdcd940a796f1c5a225d94acca04f6043ea844b2f7",
+    "questions": [
+      0,
+      11,
+      13,
+      40
+    ]
+  },
+  {
+    "file": "legal-039.pdf",
+    "index": 102,
+    "path": "full_contract_pdf/Part_III/Hosting/INKTOMICORP_06_08_1998-EX-10.14-SOFTWARE HOSTING AGREEMENT.PDF",
+    "sha256": "6e2b2de9570b3c5700731532238c140a7f6a4ca7706a10f9dd8cf87bfb646203",
+    "questions": [
+      17,
+      4,
+      23,
+      26
+    ]
+  },
+  {
+    "file": "legal-040.pdf",
+    "index": 26,
+    "path": "full_contract_pdf/Part_III/IP/ZEBRATECHNOLOGIESCORP_04_16_2014-EX-10.1-INTELLECTUAL PROPERTY AGREEMENT.PDF",
+    "sha256": "2cf6c22c19a38b1c0187e4333eeab1dd9ee9f5bbca35b8315429399de1f5e8c3",
+    "questions": [
+      0,
+      3,
+      25,
+      26
+    ]
+  },
+  {
+    "file": "legal-041.pdf",
+    "index": 238,
+    "path": "full_contract_pdf/Part_I/Joint Venture/VALENCETECHNOLOGYINC_02_14_2003-EX-10-JOINT VENTURE CONTRACT.PDF",
+    "sha256": "326b225456598ebbd24ccc3013d457932e0bac4bbc1b9f2ce079fd971ab9b32e",
+    "questions": [
+      33,
+      0,
+      7,
+      9
+    ]
+  },
+  {
+    "file": "legal-042.pdf",
+    "index": 317,
+    "path": "full_contract_pdf/Part_III/Joint Venture _ Filing/ATENTOSA_07_06_2020-EX-99.1-JOINT FILING AGREEMENT.PDF",
+    "sha256": "cd9e35c624a1043c294039173d86db772856fc177d2bb57927789e5df95def58",
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "legal-043.pdf",
+    "index": 469,
+    "path": "full_contract_pdf/Part_I/License_Agreements/GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement4.pdf",
+    "sha256": "fda483c622a73682e4b3d7c27db09bd7a6c51ed080f8ee0029b8a1f690682132",
+    "questions": [
+      2,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "file": "legal-044.pdf",
+    "index": 222,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Maintenance/XACCT Technologies, Inc.SUPPORT AND MAINTENANCE AGREEMENT.PDF",
+    "sha256": "4efb5d7e762f53cba7bf984cb496992cc20272c7b99ddca5a00ce3b91687eb21",
+    "questions": [
+      2,
+      0,
+      6,
+      5
+    ]
+  },
+  {
+    "file": "legal-045.pdf",
+    "index": 140,
+    "path": "full_contract_pdf/Part_I/Manufacturing/InmodeLtd_20190729_F-1A_EX-10.9_11743243_EX-10.9_Manufacturing Agreement.pdf",
+    "sha256": "7dfa0206dbcf443dc8334a2b1dcc50a824bf5666a75603b8c63b141aaaceacee",
+    "questions": [
+      18,
+      0,
+      9,
+      5
+    ]
+  },
+  {
+    "file": "legal-046.pdf",
+    "index": 503,
+    "path": "full_contract_pdf/Part_I/Marketing/CcRealEstateIncomeFundadv_20181205_POS 8C_EX-99.(H)(3)_11447739_EX-99.(H)(3)_Marketing Agreement.pdf",
+    "sha256": "50f0d2742c2e4294c12a7a9f4f53498de7b97660fdc3f42c1ce902905c16854e",
+    "questions": [
+      3,
+      4,
+      7,
+      1
+    ]
+  },
+  {
+    "file": "legal-047.pdf",
+    "index": 142,
+    "path": "full_contract_pdf/Part_I/Non_Compete_Non_Solicit/VIVINT SOLAR, INC. - NON-COMPETITION AGREEMENT.PDF",
+    "sha256": "bdc85ce6fd9033cc977158486fc52dd4923a12c89e478df73a62ab40001b8d9e",
+    "questions": [
+      2,
+      0,
+      4,
+      1
+    ]
+  },
+  {
+    "file": "legal-048.pdf",
+    "index": 391,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Outsourcing/SYKESHEALTHPLANSERVICESINC_04_24_1998-EX-10.14-OUTSOURCING AGREEMENT.PDF",
+    "sha256": "b7968837b8cd9064bf319e31c13a66340c2f6c2d8a77c21ec243fbb3cfda0fd1",
+    "questions": [
+      2,
+      18,
+      3,
+      6
+    ]
+  },
+  {
+    "file": "legal-049.pdf",
+    "index": 271,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Promotion/IMMUNOMEDICSINC_08_07_2019-EX-10.1-PROMOTION AGREEMENT.PDF",
+    "sha256": "8b812e3f10ff0e00a5ed297ae4091cab6caf95bc494390f77bda53b272030f53",
+    "questions": [
+      18,
+      0,
+      7,
+      16
+    ]
+  },
+  {
+    "file": "legal-050.pdf",
+    "index": 349,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Reseller/OMINTO,INC_03_29_2004-EX-10-RESELLER AGREEMENT.PDF",
+    "sha256": "f691b606a08be9225de653c577fe7bb96d7d72bab5327a743c257abefd88cdd7",
+    "questions": [
+      2,
+      3,
+      25,
+      15
+    ]
+  },
+  {
+    "file": "legal-051.pdf",
+    "index": 55,
+    "path": "full_contract_pdf/Part_III/Service/WPPPLC_04_30_2020-EX-4.28-SERVICE AGREEMENT.PDF",
+    "sha256": "f4631f848900a68114c2d0e44e0b7fded4dbdc53e07af5d85a84466bf8d963ec",
+    "questions": [
+      7,
+      13,
+      9,
+      1
+    ]
+  },
+  {
+    "file": "legal-052.pdf",
+    "index": 276,
+    "path": "full_contract_pdf/Part_III/Sponsorship/NETGROCERINC_07_31_1998-EX-10.15-SPONSORSHIP AGREEMENT.PDF",
+    "sha256": "b6d6b7093ec6dd5622285a79783b073ae5b3a5dd2f499c28d87c840f6f525f27",
+    "questions": [
+      18,
+      12,
+      7,
+      25
+    ]
+  },
+  {
+    "file": "legal-053.pdf",
+    "index": 61,
+    "path": "full_contract_pdf/Part_III/Strategic Alliance/ORBSATCORP_08_17_2007-EX-7.3-STRATEGIC ALLIANCE AGREEMENT.PDF",
+    "sha256": "9897f2736e7876d5442bff234efde414c40e9918265627d6fc42ed7bb12d8d71",
+    "questions": [
+      4,
+      1,
+      19,
+      40
+    ]
+  },
+  {
+    "file": "legal-054.pdf",
+    "index": 115,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Supply/BELLICUMPHARMACEUTICALS,INC_05_07_2019-EX-10.1-Supply Agreement.PDF",
+    "sha256": "021e17a484f3bd2d6025c3c8f072bfb7bcd2759da361231c661f2eab52af6aa0",
+    "questions": [
+      18,
+      3,
+      7,
+      26
+    ]
+  },
+  {
+    "file": "legal-055.pdf",
+    "index": 131,
+    "path": "full_contract_pdf/Part_I/Transportation/TcPipelinesLp_20160226_10-K_EX-99.12_9454048_EX-99.12_Transportation Agreement.pdf",
+    "sha256": "9c3870c741d211287bba688932594078addc0e1362cd1623590e34a76131052e",
+    "questions": [
+      0,
+      7,
+      1,
+      22
+    ]
+  },
+  {
+    "file": "legal-056.pdf",
+    "index": 484,
+    "path": "full_contract_pdf/Part_I/Affiliate_Agreements/SteelVaultCorp_20081224_10-K_EX-10.16_3074935_EX-10.16_Affiliate Agreement.pdf",
+    "sha256": "188efe38ab1c503183e853ee80857ec2b14cb8e3b3c4b7b770ed64d7ebee8e50",
+    "questions": [
+      33,
+      35,
+      11,
+      5
+    ]
+  },
+  {
+    "file": "legal-057.pdf",
+    "index": 351,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Agency Agreements/OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT1.pdf",
+    "sha256": "70d4ce0ed47fa5ac36934dccda08550963b76354fe5c4cfb2388332d4a44bf5f",
+    "questions": [
+      2,
+      0,
+      1,
+      19
+    ]
+  },
+  {
+    "file": "legal-058.pdf",
+    "index": 464,
+    "path": "full_contract_pdf/Part_I/Co_Branding/EbixInc_20010515_10-Q_EX-10.3_4049767_EX-10.3_Co-Branding Agreement.pdf",
+    "sha256": "8dbcf34bbffc89dd68056bf2c2129169572cbea6274297b03512db95471e3139",
+    "questions": [
+      18,
+      10,
+      7,
+      22
+    ]
+  },
+  {
+    "file": "legal-059.pdf",
+    "index": 333,
+    "path": "full_contract_pdf/Part_III/Collaboration/SPIENERGYCO,LTD_07_10_2014-EX-10-Cooperation Agreement of 50MWp Photovoltaic Grid-connected Power Generation Project in Yangqiao of~1.PDF",
+    "sha256": "221bcf4934f7828cf2a46cc584a9d097e5fd5c701c07df19adfc97b5332f77c2",
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "legal-060.pdf",
+    "index": 29,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/GLOBALTECHNOLOGIESLTD_06_08_2020-EX-10.16-CONSULTING AGREEMENT.PDF",
+    "sha256": "05767afd3d302ea306796fdbf6feb95ad2bd676be1dfcfdebe6bc32f1159f68a",
+    "questions": [
+      2,
+      18,
+      0,
+      7
+    ]
+  },
+  {
+    "file": "legal-061.pdf",
+    "index": 254,
+    "path": "full_contract_pdf/Part_III/Development/Array BioPharma Inc. - LICENSE, DEVELOPMENT AND COMMERCIALIZATION AGREEMENT.PDF",
+    "sha256": "5d339dfdc809ceeab28dc8b3ec17f041365febac0c7f3b715d9bcc75d8a186f7",
+    "questions": [
+      10,
+      4,
+      21,
+      19
+    ]
+  },
+  {
+    "file": "legal-062.pdf",
+    "index": 260,
+    "path": "full_contract_pdf/Part_III/Distributor/ETELOS,INC_03_09_2004-EX-10.8-DISTRIBUTOR AGREEMENT.PDF",
+    "sha256": "a48ecf5bb19171e93f0c32719389cf02826165e8942f5edc62b08ba85ba2e053",
+    "questions": [
+      2,
+      18,
+      25,
+      15
+    ]
+  },
+  {
+    "file": "legal-063.pdf",
+    "index": 261,
+    "path": "full_contract_pdf/Part_I/Endorsement/LifewayFoodsInc_20160316_10-K_EX-10.24_9489766_EX-10.24_Endorsement Agreement.pdf",
+    "sha256": "ae54c931d9e443d75557f2458b0db354026be9ed7a8a5ec8736d010af39a95d6",
+    "questions": [
+      28,
+      3,
+      25,
+      1
+    ]
+  },
+  {
+    "file": "legal-064.pdf",
+    "index": 438,
+    "path": "full_contract_pdf/Part_III/Endorsement Agreement/TEARDROPGOLFCO_10_23_1996-EX-10.12-ENDORSEMENT AGREEMENT.PDF",
+    "sha256": "f4647439c5736442cac008c549a2aeae0751446ea2ce385b8fe005b4448ac3e3",
+    "questions": [
+      18,
+      0,
+      3,
+      4
+    ]
+  },
+  {
+    "file": "legal-065.pdf",
+    "index": 394,
+    "path": "full_contract_pdf/Part_I/Franchise/SimplicityEsportsGamingCompany_20181130_8-K_EX-10.1_11444071_EX-10.1_Franchise Agreement.pdf",
+    "sha256": "bef0da88d542d5f6bca89795103c8aac859b92d0d0cb0b9bb70950f655e013d6",
+    "questions": [
+      2,
+      3,
+      21,
+      1
+    ]
+  },
+  {
+    "file": "legal-066.pdf",
+    "index": 336,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Hosting/HEALTHGATEDATACORP_11_24_1999-EX-10.1-HOSTING AND MANAGEMENT AGREEMENT - Escrow Agreement.pdf",
+    "sha256": "6cea0f3bf3f61e2fbdd57388b97571423e58b83b5a9e46ca4fd32653bd1df050",
+    "questions": [
+      35,
+      0,
+      7,
+      1
+    ]
+  },
+  {
+    "file": "legal-067.pdf",
+    "index": 342,
+    "path": "full_contract_pdf/Part_III/IP/FIDELITYNATIONALINFORMATIONSERVICES,INC_08_05_2009-EX-10.3-INTELLECTUAL PROPERTY AGREEMENT.PDF",
+    "sha256": "af5e14f37a7ac776c45492e171dc970103b2d15d9ffb79f0e78cb36f4603fde0",
+    "questions": [
+      27,
+      18,
+      26,
+      1
+    ]
+  },
+  {
+    "file": "legal-068.pdf",
+    "index": 415,
+    "path": "full_contract_pdf/Part_I/Joint Venture/ACCELERATEDTECHNOLOGIESHOLDINGCORP_04_24_2003-EX-10.13-JOINT VENTURE AGREEMENT.PDF",
+    "sha256": "b8fc19715a6290de9117291da70632eb1c2575453d228c45f63dbfbe58264dfd",
+    "questions": [
+      18,
+      4,
+      7,
+      19
+    ]
+  },
+  {
+    "file": "legal-069.pdf",
+    "index": 264,
+    "path": "full_contract_pdf/Part_III/Joint Venture _ Filing/SPRINGBANKPHARMACEUTICALS,INC_04_08_2020-EX-99.A-JOINT FILING AGREEMENT.PDF",
+    "sha256": "f759d5fd195b4cf687d91671c7263edfe3cf04a4726712fb711fbe5df587b029",
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "legal-070.pdf",
+    "index": 39,
+    "path": "full_contract_pdf/Part_I/License_Agreements/CytodynInc_20200109_10-Q_EX-10.5_11941634_EX-10.5_License Agreement.pdf",
+    "sha256": "7338829142b4005fa66bc899505d56e6ce46ab8e5ccde9fa69a5e2a9cfcb1452",
+    "questions": [
+      17,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "file": "legal-071.pdf",
+    "index": 125,
+    "path": "full_contract_pdf/Part_III/Maintenance/SLOVAKWIRELESSFINANCECOBV_03_28_2001-EX-4.(B)(II).3-Maintenance and support contract for SICAP(R) modules.PDF",
+    "sha256": "f28f6a6871f5df6db523cc87fbc6a53b44e1b2a67a36ff39c421c910369fd373",
+    "questions": [
+      18,
+      0,
+      3,
+      5
+    ]
+  },
+  {
+    "file": "legal-072.pdf",
+    "index": 315,
+    "path": "full_contract_pdf/Part_III/Manufacturing/Cerus Corporation - FIRST AMEND TO SUPPLY AND MANUFACTURING AGREEMENT.PDF",
+    "sha256": "64d4b2c029e910d378998d29734ab11e67a2aabdd3f991e0d2a613e38e9a1343",
+    "questions": [
+      2,
+      0,
+      3,
+      1
+    ]
+  },
+  {
+    "file": "legal-073.pdf",
+    "index": 408,
+    "path": "full_contract_pdf/Part_III/Marketing/Monsanto Company - SECOND A_R EXCLUSIVE AGENCY AND MARKETING AGREEMENT .PDF",
+    "sha256": "2af60ae065622f01baacd83adef2324d873a4b3a264038d4e3f5d1cd97c81307",
+    "questions": [
+      2,
+      3,
+      4,
+      14
+    ]
+  },
+  {
+    "file": "legal-074.pdf",
+    "index": 181,
+    "path": "full_contract_pdf/Part_I/Non_Compete_Non_Solicit/WESTERN COPPER - NON-COMPETITION AGREEMENT.PDF",
+    "sha256": "1202f2c9c7a75be824eda312cd8ab2248e85a76717b279815ba04c0fd70799f5",
+    "questions": [
+      0,
+      3,
+      7,
+      9
+    ]
+  },
+  {
+    "file": "legal-075.pdf",
+    "index": 478,
+    "path": "full_contract_pdf/Part_I/Outsourcing/ParatekPharmaceuticalsInc_20170505_10-KA_EX-10.29_10323872_EX-10.29_Outsourcing Agreement.pdf",
+    "sha256": "efdc607a19a80f5dd4d5a385baf876a08c5e51fdbaa08bc8332f16c422d4ae7e",
+    "questions": [
+      2,
+      17,
+      1,
+      20
+    ]
+  },
+  {
+    "file": "legal-076.pdf",
+    "index": 8,
+    "path": "full_contract_pdf/Part_I/Promotion/DovaPharmaceuticalsInc_20181108_10-Q_EX-10.2_11414857_EX-10.2_Promotion Agreement.pdf",
+    "sha256": "d54efd8362343a72cedc73f0430bdb2568cc33d46ab7edfab8823ecc81a71bf0",
+    "questions": [
+      2,
+      12,
+      3,
+      4
+    ]
+  },
+  {
+    "file": "legal-077.pdf",
+    "index": 459,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Reseller/MTITECHNOLOGYCORP_11_16_2004-EX-10.102-Reseller Agreement Premier Addendum.PDF",
+    "sha256": "400507f8a717ee846d4e0259d9a58c716181e8e8c536af9b9e8c78a1bcfcafd4",
+    "questions": [
+      4,
+      7,
+      26,
+      34
+    ]
+  },
+  {
+    "file": "legal-078.pdf",
+    "index": 103,
+    "path": "full_contract_pdf/Part_III/Service/OAKTREECAPITALGROUP,LLC_03_02_2020-EX-10.8-Services Agreement.PDF",
+    "sha256": "a3b5c06107ba5bf2899186e2102ba5e19924602d1898da864712539eb3331528",
+    "questions": [
+      0,
+      3,
+      4,
+      7
+    ]
+  },
+  {
+    "file": "legal-079.pdf",
+    "index": 281,
+    "path": "full_contract_pdf/Part_III/Sponsorship/CURAEGISTECHNOLOGIES,INC_05_26_2010-EX-1-CORPORATE SPONSORSHIP AGREEMENT.PDF",
+    "sha256": "3ae56879602068e4bbec185db9a8d940dbdd1a37641a1cf7704394aa01724f21",
+    "questions": [
+      2,
+      18,
+      7,
+      38
+    ]
+  },
+  {
+    "file": "legal-080.pdf",
+    "index": 251,
+    "path": "full_contract_pdf/Part_III/Strategic Alliance/SUCAMPOPHARMACEUTICALS,INC_11_04_2015-EX-10.2-STRATEGIC ALLIANCE AGREEMENT.PDF",
+    "sha256": "8c3d00fe05f4a709ff599a76ceb160c84b1cee8f882569733878f094bce756bb",
+    "questions": [
+      18,
+      33,
+      35,
+      1
+    ]
+  },
+  {
+    "file": "legal-081.pdf",
+    "index": 399,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Supply/PROFOUNDMEDICALCORP_08_29_2019-EX-4.5-SUPPLY AGREEMENT.PDF",
+    "sha256": "6b17706d2e507b4a315fac2b915eff8e86c76fb22df1e240827d56a8ce465534",
+    "questions": [
+      2,
+      3,
+      21,
+      15
+    ]
+  },
+  {
+    "file": "legal-082.pdf",
+    "index": 98,
+    "path": "full_contract_pdf/Part_I/Transportation/PenntexMidstreamPartnersLp_20150416_S-1A_EX-10.4_9042833_EX-10.4_Transportation Agreement.pdf",
+    "sha256": "2a5f3c4f00225f134976c2ca5a5a1923bb02a679a772a942792c45c77f978047",
+    "questions": [
+      10,
+      1,
+      5,
+      22
+    ]
+  },
+  {
+    "file": "legal-083.pdf",
+    "index": 129,
+    "path": "full_contract_pdf/Part_I/Affiliate_Agreements/DigitalCinemaDestinationsCorp_20111220_S-1_EX-10.10_7346719_EX-10.10_Affiliate Agreement.pdf",
+    "sha256": "bdb7d1532a642920cd915516243718bfbcf6c436248902c58b97c4cc005b317d",
+    "questions": [
+      3,
+      13,
+      9,
+      14
+    ]
+  },
+  {
+    "file": "legal-084.pdf",
+    "index": 316,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Agency Agreements/OLDAPIWIND-DOWNLTD_01_08_2016-EX-1.3-AGENCY AGREEMENT2.pdf",
+    "sha256": "5887262732ce60cc55b7b86c8c3413a701b95ada83cbfa84ee02a1073d9e6b46",
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "legal-085.pdf",
+    "index": 286,
+    "path": "full_contract_pdf/Part_I/Co_Branding/RandWorldwideInc_20010402_8-KA_EX-10.2_2102464_EX-10.2_Co-Branding Agreement.pdf",
+    "sha256": "55e4cdd300eaa312cd29ea71dfd5e44eb935c7f7e68554a2888da701ef0d4b12",
+    "questions": [
+      17,
+      0,
+      11,
+      5
+    ]
+  },
+  {
+    "file": "legal-086.pdf",
+    "index": 226,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Collaboration/IDREAMSKYTECHNOLOGYLTD_07_03_2014-EX-10.39-Cooperation Agreement on Mobile Game Business.PDF",
+    "sha256": "c1336673650746e71e23482b54c47570062dad1f5b04c6f469ba9648197ffdab",
+    "questions": [
+      2,
+      18,
+      0,
+      9
+    ]
+  },
+  {
+    "file": "legal-087.pdf",
+    "index": 373,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Consulting Agreements/ADUROBIOTECH,INC_06_02_2020-EX-10.7-CONSULTING AGREEMENT.PDF",
+    "sha256": "18fc8a33dd82875ef8f31bd70d70d4bd96572d5d9730a6ac31a71cef1200aaea",
+    "questions": [
+      2,
+      4,
+      23,
+      1
+    ]
+  },
+  {
+    "file": "legal-088.pdf",
+    "index": 108,
+    "path": "full_contract_pdf/Part_I/Development/AimmuneTherapeuticsInc_20200205_8-K_EX-10.3_11967170_EX-10.3_Development Agreement.pdf",
+    "sha256": "c4af82e1da4bc66a56b6a4533286c3e677e8f578eef0ea42c1087df116ae8f6b",
+    "questions": [
+      2,
+      18,
+      0,
+      9
+    ]
+  },
+  {
+    "file": "legal-089.pdf",
+    "index": 167,
+    "path": "full_contract_pdf/Part_III/Distributor/ENTERTAINMENTGAMINGASIAINC_02_15_2005-EX-10.5-DISTRIBUTOR AGREEMENT.PDF",
+    "sha256": "40843ae37bda539870e579ea6250436ff53ee0b8279ce69467519c9147e489e5",
+    "questions": [
+      3,
+      8,
+      9,
+      5
+    ]
+  },
+  {
+    "file": "legal-090.pdf",
+    "index": 64,
+    "path": "full_contract_pdf/Part_I/Endorsement/GridironBionutrientsInc_20171206_8-K_EX-10.2_10972556_EX-10.2_Endorsement Agreement.pdf",
+    "sha256": "70242fc7cf247c23199e77c3eb3d6a9496412b79c2431655ed8ade17adfff876",
+    "questions": [
+      2,
+      0,
+      1,
+      19
+    ]
+  },
+  {
+    "file": "legal-091.pdf",
+    "index": 291,
+    "path": "full_contract_pdf/Part_III/Endorsement Agreement/HOLIDAYRVSUPERSTORESINC_04_15_2002-EX-10.13-ENDORSEMENT AGREEMENT.PDF",
+    "sha256": "549773b2e2ac8959448f4ff3873369bb55c3d7de6a1981f6e5cdc28869c69db1",
+    "questions": [
+      2,
+      7,
+      25,
+      15
+    ]
+  },
+  {
+    "file": "legal-092.pdf",
+    "index": 162,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/Franchise/MRSFIELDSORIGINALCOOKIESINC_01_29_1998-EX-10-FRANCHISE AGREEMENT.PDF",
+    "sha256": "b33a2c2de56069ee326fc9df4e0dc48dcc1640c2488c2816c4d73e828dd17cbe",
+    "questions": [
+      0,
+      7,
+      1,
+      5
+    ]
+  },
+  {
+    "file": "legal-093.pdf",
+    "index": 441,
+    "path": "full_contract_pdf/Part_III/Hosting/BLUEFLYINC_03_27_2002-EX-10.27-e-business Hosting Agreement.PDF",
+    "sha256": "3403a8e5630a21242e01d8143e4fb330a0b39ab49807cdb7734cb5bcbf1db87f",
+    "questions": [
+      3,
+      4,
+      6,
+      1
+    ]
+  },
+  {
+    "file": "legal-094.pdf",
+    "index": 18,
+    "path": "full_contract_pdf/Part_II/Commercial Contracts (Part II-A)/IP/PREMIERBIOMEDICALINC_05_14_2020-EX-10.2-INTELLECTUAL PROPERTY AGREEMENT.PDF",
+    "sha256": "551960215a8c5708ea4a24cd4e2ee2aae6534853894f6cf6368b303d49a9e7f1",
+    "questions": [
+      3,
+      25,
+      1,
+      19
+    ]
+  },
+  {
+    "file": "legal-095.pdf",
+    "index": 501,
+    "path": "full_contract_pdf/Part_I/Joint Venture/NOVOINTEGRATEDSCIENCES,INC_12_23_2019-EX-10.1-JOINT VENTURE AGREEMENT.PDF",
+    "sha256": "5f679aa2b1aa06cdca4afb1e171cb4f1cbeb45fbeb116d52d6f1b23d31df1533",
+    "questions": [
+      3,
+      21,
+      1,
+      19
+    ]
+  },
+  {
+    "file": "legal-096.pdf",
+    "index": 4,
+    "path": "full_contract_pdf/Part_III/Joint Venture _ Filing/NELNETINC_04_08_2020-EX-1-JOINT FILING AGREEMENT.PDF",
+    "sha256": "1bc69e5c9ad9ffb84b00971a0a36798fb20c57a70b3e7d35859f7bd51aea6a2c",
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "legal-097.pdf",
+    "index": 388,
+    "path": "full_contract_pdf/Part_I/License_Agreements/GluMobileInc_20070319_S-1A_EX-10.09_436630_EX-10.09_Content License Agreement3.pdf",
+    "sha256": "edc5108accdb2582103c356399729d334be7e6d539cd9eb9863b9c1f102afb20",
+    "questions": [
+      2,
+      0,
+      1,
+      19
+    ]
+  },
+  {
+    "file": "legal-098.pdf",
+    "index": 130,
+    "path": "full_contract_pdf/Part_III/Maintenance/VERTICALNETINC_04_01_2002-EX-10.19-MAINTENANCE AND SUPPORT AGREEMENT.PDF",
+    "sha256": "458e56739492284bf02e73db4c583b9072ceda43697a5a977267a3e896f2d359",
+    "questions": [
+      17,
+      0,
+      13,
+      1
+    ]
+  },
+  {
+    "file": "legal-099.pdf",
+    "index": 72,
+    "path": "full_contract_pdf/Part_III/Manufacturing/Antares Pharma, Inc. - Manufacturing Agreement.PDF",
+    "sha256": "9a7ac01aa35dd54b6baa6e5c08997e43bca5b4c698ea26f5a27608d3ca354666",
+    "questions": [
+      18,
+      33,
+      35,
+      7
+    ]
+  },
+  {
+    "file": "legal-100.pdf",
+    "index": 47,
+    "path": "full_contract_pdf/Part_III/Marketing/Zounds Hearing, Inc. - MANUFACTURING DESIGN MARKETING AGREEMENT.PDF",
+    "sha256": "2fdffa40c17dae3401225e0890df9e56b0f412e47f896ad30d3dfbe3c988230d",
+    "questions": [
+      18,
+      12,
+      0,
+      6
+    ]
+  },
+  {
+    "file": "tatqa_0000_3ffd9053.docx",
+    "index": 0,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0001_53474060.pdf",
+    "index": 1,
+    "questions": [
+      0,
+      3,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0004_f8ac9ddd.pdf",
+    "index": 4,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0006_789efd09.pdf",
+    "index": 6,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0007_403df8e0.pdf",
+    "index": 7,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0008_77d8e381.pdf",
+    "index": 8,
+    "questions": [
+      0,
+      2,
+      1,
+      3
+    ]
+  },
+  {
+    "file": "tatqa_0009_644a6917.pdf",
+    "index": 9,
+    "questions": [
+      3,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0012_1c9e6c58.pdf",
+    "index": 12,
+    "questions": [
+      3,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0013_8749fc7b.pdf",
+    "index": 13,
+    "questions": [
+      1,
+      2,
+      0,
+      5
+    ]
+  },
+  {
+    "file": "tatqa_0015_386352cf.docx",
+    "index": 15,
+    "questions": [
+      5,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0016_285a1ced.docx",
+    "index": 16,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0017_c3d2669c.pdf",
+    "index": 17,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0018_5127ef77.docx",
+    "index": 18,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0019_b3f4d2dd.pdf",
+    "index": 19,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0020_0f012382.pdf",
+    "index": 20,
+    "questions": [
+      5,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0021_13bb283b.pdf",
+    "index": 21,
+    "questions": [
+      3,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0022_8692f92d.pdf",
+    "index": 22,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0025_5edfd497.pdf",
+    "index": 25,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0028_00a5764e.docx",
+    "index": 28,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0029_b05fde22.pdf",
+    "index": 29,
+    "questions": [
+      1,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0030_68bafc82.docx",
+    "index": 30,
+    "questions": [
+      3,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0031_bcbd7783.docx",
+    "index": 31,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0035_361835e5.pdf",
+    "index": 35,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0037_8ba4089b.pdf",
+    "index": 37,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0038_75c4ce3e.pdf",
+    "index": 38,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0039_e8a14965.pdf",
+    "index": 39,
+    "questions": [
+      2,
+      1,
+      3,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0042_9989ca79.docx",
+    "index": 42,
+    "questions": [
+      5,
+      4,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0046_e71199c7.pdf",
+    "index": 46,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0047_d476a981.docx",
+    "index": 47,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0049_65264b50.docx",
+    "index": 49,
+    "questions": [
+      3,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0052_d58cd518.docx",
+    "index": 52,
+    "questions": [
+      0,
+      5,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0057_1c48b8a3.docx",
+    "index": 57,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0058_34f239a7.pdf",
+    "index": 58,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0060_97b55a6f.pdf",
+    "index": 60,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0061_6abeb5d3.docx",
+    "index": 61,
+    "questions": [
+      3,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0062_da44d518.pdf",
+    "index": 62,
+    "questions": [
+      3,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0066_65cde743.docx",
+    "index": 66,
+    "questions": [
+      3,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0068_15348b2f.pdf",
+    "index": 68,
+    "questions": [
+      3,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0071_a7a7ede0.docx",
+    "index": 71,
+    "questions": [
+      0,
+      3,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0073_914fca09.docx",
+    "index": 73,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0075_1aa69af8.docx",
+    "index": 75,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0076_62425e9b.pdf",
+    "index": 76,
+    "questions": [
+      3,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0080_6d9e104c.pdf",
+    "index": 80,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0081_b224a7d4.docx",
+    "index": 81,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0084_f5cab3e6.docx",
+    "index": 84,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0086_ece5c810.docx",
+    "index": 86,
+    "questions": [
+      2,
+      0,
+      1,
+      3
+    ]
+  },
+  {
+    "file": "tatqa_0087_502dd70a.pdf",
+    "index": 87,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0088_9afaa852.docx",
+    "index": 88,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0091_8edfdb1c.pdf",
+    "index": 91,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0092_93f11a3d.pdf",
+    "index": 92,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0093_b24ee687.docx",
+    "index": 93,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0096_d7a538e8.pdf",
+    "index": 96,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0097_073a0021.docx",
+    "index": 97,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0100_af31958a.docx",
+    "index": 100,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0101_56506759.docx",
+    "index": 101,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0105_fd7e14ed.pdf",
+    "index": 105,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0108_39fda147.docx",
+    "index": 108,
+    "questions": [
+      0,
+      3,
+      5,
+      4
+    ]
+  },
+  {
+    "file": "tatqa_0109_00addb09.docx",
+    "index": 109,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0110_ec3603ca.docx",
+    "index": 110,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0111_d4d2731b.pdf",
+    "index": 111,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0112_79a8ddc2.docx",
+    "index": 112,
+    "questions": [
+      4,
+      5,
+      3
+    ]
+  },
+  {
+    "file": "tatqa_0113_b42dd0bb.docx",
+    "index": 113,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0115_47aef271.pdf",
+    "index": 115,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0116_26d46b77.pdf",
+    "index": 116,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0118_02a7787e.pdf",
+    "index": 118,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0119_cf49db0f.docx",
+    "index": 119,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0120_7d228e82.docx",
+    "index": 120,
+    "questions": [
+      1,
+      3,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0123_a190aaec.pdf",
+    "index": 123,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0125_b6fa85a0.docx",
+    "index": 125,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0126_577a9bb6.pdf",
+    "index": 126,
+    "questions": [
+      4,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0128_aea0cfae.pdf",
+    "index": 128,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0129_1fc1784c.docx",
+    "index": 129,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0130_37fc1d68.pdf",
+    "index": 130,
+    "questions": [
+      2,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0131_2e0e3d40.pdf",
+    "index": 131,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0132_80e4cf21.docx",
+    "index": 132,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0134_7fa11b39.docx",
+    "index": 134,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0135_89cf13a2.pdf",
+    "index": 135,
+    "questions": [
+      0,
+      2,
+      3,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0137_879fb3ae.docx",
+    "index": 137,
+    "questions": [
+      5,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0138_ef1f83ac.docx",
+    "index": 138,
+    "questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "file": "tatqa_0141_001e29d7.docx",
+    "index": 141,
+    "questions": [
+      3,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0142_0027cf6e.docx",
+    "index": 142,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0144_4c2f88e1.pdf",
+    "index": 144,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0147_6455b0fa.pdf",
+    "index": 147,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0148_cca95e4f.pdf",
+    "index": 148,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0151_b1b21d4c.docx",
+    "index": 151,
+    "questions": [
+      3,
+      5,
+      2,
+      1,
+      0,
+      4
+    ]
+  },
+  {
+    "file": "tatqa_0152_d0810768.docx",
+    "index": 152,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0153_f6dd98fe.docx",
+    "index": 153,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0156_4bf2b6c8.pdf",
+    "index": 156,
+    "questions": [
+      2,
+      5,
+      4
+    ]
+  },
+  {
+    "file": "tatqa_0157_fb333978.docx",
+    "index": 157,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0158_fa0d7378.docx",
+    "index": 158,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0159_921148c5.docx",
+    "index": 159,
+    "questions": [
+      3,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0161_88f5faa2.pdf",
+    "index": 161,
+    "questions": [
+      3,
+      0,
+      4,
+      5
+    ]
+  },
+  {
+    "file": "tatqa_0163_139e8d2d.pdf",
+    "index": 163,
+    "questions": [
+      3,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0165_329e3ff5.docx",
+    "index": 165,
+    "questions": [
+      3,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0167_cac80246.pdf",
+    "index": 167,
+    "questions": [
+      5,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0170_561569ae.docx",
+    "index": 170,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0171_8b2c7a63.docx",
+    "index": 171,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0175_890a7843.docx",
+    "index": 175,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0176_467f55db.pdf",
+    "index": 176,
+    "questions": [
+      0,
+      2,
+      1,
+      4
+    ]
+  },
+  {
+    "file": "tatqa_0177_46466da8.docx",
+    "index": 177,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0178_424c1a41.pdf",
+    "index": 178,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0179_704b5994.pdf",
+    "index": 179,
+    "questions": [
+      5,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0180_1cacb8a3.pdf",
+    "index": 180,
+    "questions": [
+      5,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0181_f84f55c4.pdf",
+    "index": 181,
+    "questions": [
+      0,
+      1,
+      2,
+      3
+    ]
+  },
+  {
+    "file": "tatqa_0182_ed99123e.pdf",
+    "index": 182,
+    "questions": [
+      0,
+      3,
+      4,
+      5
+    ]
+  },
+  {
+    "file": "tatqa_0183_2bc7fad1.pdf",
+    "index": 183,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0188_5b874c83.docx",
+    "index": 188,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0189_fe20d447.pdf",
+    "index": 189,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0190_736f65a8.pdf",
+    "index": 190,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0191_d8d5f6c9.pdf",
+    "index": 191,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0192_1ccf32ea.pdf",
+    "index": 192,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0193_44c7c9ef.pdf",
+    "index": 193,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0197_88097457.docx",
+    "index": 197,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0198_41abd239.pdf",
+    "index": 198,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0199_8dce706b.pdf",
+    "index": 199,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0200_bea3f426.docx",
+    "index": 200,
+    "questions": [
+      3,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0203_13d33e02.docx",
+    "index": 203,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0205_63a1e75f.pdf",
+    "index": 205,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0207_ecbdd061.docx",
+    "index": 207,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0208_8217d51e.docx",
+    "index": 208,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0210_9e0ae25d.docx",
+    "index": 210,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0211_61b146df.docx",
+    "index": 211,
+    "questions": [
+      4,
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0212_25b58dc8.docx",
+    "index": 212,
+    "questions": [
+      3,
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0213_946c64c4.docx",
+    "index": 213,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0216_0f04b820.pdf",
+    "index": 216,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0217_e3ad8352.docx",
+    "index": 217,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0219_354bb757.docx",
+    "index": 219,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0222_ec8d8bf5.docx",
+    "index": 222,
+    "questions": [
+      3,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0223_4670cbd8.docx",
+    "index": 223,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0224_d62ea892.pdf",
+    "index": 224,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0226_3661fba5.docx",
+    "index": 226,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0227_c6df9f0a.docx",
+    "index": 227,
+    "questions": [
+      5,
+      0,
+      4
+    ]
+  },
+  {
+    "file": "tatqa_0231_241e4c9c.pdf",
+    "index": 231,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0232_c107d7d9.pdf",
+    "index": 232,
+    "questions": [
+      5,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0234_e9d3bb25.pdf",
+    "index": 234,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0239_abba843f.pdf",
+    "index": 239,
+    "questions": [
+      3,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0241_dff0ca31.pdf",
+    "index": 241,
+    "questions": [
+      0,
+      5,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0243_6cff0af2.docx",
+    "index": 243,
+    "questions": [
+      1,
+      2,
+      3,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0244_b7650647.pdf",
+    "index": 244,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0246_9b0abd12.pdf",
+    "index": 246,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0248_69d42a72.docx",
+    "index": 248,
+    "questions": [
+      5,
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0249_02913daf.docx",
+    "index": 249,
+    "questions": [
+      0,
+      2,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0250_a65ebf76.pdf",
+    "index": 250,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0251_fdc2dbb8.pdf",
+    "index": 251,
+    "questions": [
+      1,
+      0,
+      4,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0253_98db5a3a.pdf",
+    "index": 253,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0255_a98c60cd.docx",
+    "index": 255,
+    "questions": [
+      4,
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0256_861ad987.pdf",
+    "index": 256,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0257_708fa58a.docx",
+    "index": 257,
+    "questions": [
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0258_03ef04b2.pdf",
+    "index": 258,
+    "questions": [
+      3,
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0259_3b51990b.pdf",
+    "index": 259,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0260_d8d662b8.pdf",
+    "index": 260,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0262_21a432eb.docx",
+    "index": 262,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0264_2a704bb9.docx",
+    "index": 264,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0267_1aef0c1f.pdf",
+    "index": 267,
+    "questions": [
+      3,
+      1,
+      2,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0272_62d958c0.docx",
+    "index": 272,
+    "questions": [
+      2,
+      3,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0273_2962bec4.docx",
+    "index": 273,
+    "questions": [
+      0,
+      1,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0274_bee68d71.docx",
+    "index": 274,
+    "questions": [
+      2,
+      0,
+      1
+    ]
+  },
+  {
+    "file": "tatqa_0275_981e181b.docx",
+    "index": 275,
+    "questions": [
+      1,
+      0,
+      2
+    ]
+  },
+  {
+    "file": "tatqa_0276_7a9fdd23.docx",
+    "index": 276,
+    "questions": [
+      1,
+      2,
+      3,
+      0
+    ]
+  },
+  {
+    "file": "tatqa_0277_8db2d2a5.docx",
+    "index": 277,
+    "questions": [
+      2,
+      1,
+      0
+    ]
+  },
+  {
+    "file": "cuad-008f7def54b9.docx",
+    "index": 349,
+    "edits": [
+      {
+        "type": "definition_term",
+        "paragraph": 4,
+        "start": 93,
+        "length": 7,
+        "insert": null,
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 15,
+        "start": 35,
+        "length": 245,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 36,
+        "start": 679,
+        "length": 0,
+        "insert": " The receiving Party shall return or destroy all Confidential Information within 90 days after a written request.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 39,
+        "start": 149,
+        "length": 0,
+        "insert": " Any audit under this Section shall be conducted no more than once in any 60-month period.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 42,
+        "start": 100,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 48,
+        "start": 0,
+        "length": 296,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 50,
+        "start": 80,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 87,
+        "start": 98,
+        "length": 2,
+        "insert": "5",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_strike",
+        "paragraph": 107,
+        "start": 33,
+        "length": 1,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 118,
+        "start": 32,
+        "length": 4,
+        "insert": "2,070",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-00e0c7a0877e.docx",
+    "index": 94,
+    "edits": [
+      {
+        "type": "numeral_change",
+        "paragraph": 2,
+        "start": 5060,
+        "length": 24,
+        "insert": "thirty (30)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 4,
+        "start": 2306,
+        "length": 24,
+        "insert": "three (3)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 6,
+        "start": 2690,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 8,
+        "start": 2343,
+        "length": 0,
+        "insert": " The receiving Party shall return or destroy all Confidential Information within 3 days after a written request.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 10,
+        "start": 1062,
+        "length": 175,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-02d043ec3ad2.docx",
+    "index": 482,
+    "edits": [
+      {
+        "type": "inserted_clause",
+        "paragraph": 4,
+        "start": 619,
+        "length": 0,
+        "insert": " Service credits shall be Customer's sole remedy for availability below 98 percent.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 11,
+        "start": 586,
+        "length": 0,
+        "insert": " Supplier shall maintain commercial general liability insurance of not less than $5000,000 per occurrence.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 13,
+        "start": 266,
+        "length": 11,
+        "insert": "thirty (30)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 14,
+        "start": 266,
+        "length": 4,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 22,
+        "start": 327,
+        "length": 0,
+        "insert": " Service credits shall be Customer's sole remedy for availability below 99 percent.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 28,
+        "start": 13,
+        "length": 319,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 31,
+        "start": 0,
+        "length": 285,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 40,
+        "start": 95,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 43,
+        "start": 311,
+        "length": 9,
+        "insert": "7,500,000",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 57,
+        "start": 417,
+        "length": 9,
+        "insert": null,
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-0667f7c262c1.docx",
+    "index": 497,
+    "edits": [
+      {
+        "type": "struck_paragraph",
+        "paragraph": 3,
+        "start": 0,
+        "length": 188,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 4,
+        "start": 161,
+        "length": 0,
+        "insert": " Notwithstanding the foregoing, neither Party's aggregate liability under this Agreement shall exceed the fees paid in the 30 months preceding the claim.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 5,
+        "start": 42,
+        "length": 2,
+        "insert": "80",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 6,
+        "start": 357,
+        "length": 10,
+        "insert": "five (5)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 7,
+        "start": 1104,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 8,
+        "start": 444,
+        "length": 0,
+        "insert": " Any audit under this Section shall be conducted no more than once in any 18-month period.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 10,
+        "start": 0,
+        "length": 130,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 13,
+        "start": 0,
+        "length": 184,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-09bebb14eb90.docx",
+    "index": 431,
+    "edits": [
+      {
+        "type": "inserted_clause",
+        "paragraph": 2,
+        "start": 921,
+        "length": 0,
+        "insert": " Price increases shall not exceed 7 percent in any contract year.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 9,
+        "start": 302,
+        "length": 103,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 17,
+        "start": 146,
+        "length": 4,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 18,
+        "start": 613,
+        "length": 6,
+        "insert": "117,604",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 23,
+        "start": 264,
+        "length": 0,
+        "insert": " This Agreement shall be governed by the laws of the State of Illinois, without regard to conflict of laws principles.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 28,
+        "start": 64,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 34,
+        "start": 0,
+        "length": 324,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 40,
+        "start": 180,
+        "length": 209,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 41,
+        "start": 124,
+        "length": 0,
+        "insert": " This Agreement shall be governed by the laws of the State of Washington, without regard to conflict of laws principles.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 43,
+        "start": 183,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-09c2bd40f5d4.docx",
+    "index": 198,
+    "edits": [
+      {
+        "type": "definition_term",
+        "paragraph": 2,
+        "start": 149,
+        "length": 8,
+        "insert": "Goods",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 3,
+        "start": 203,
+        "length": 0,
+        "insert": " The obligations in this Section shall survive for 12 years after termination.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 7,
+        "start": 117,
+        "length": 4,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 19,
+        "start": 0,
+        "length": 144,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_strike",
+        "paragraph": 40,
+        "start": 11,
+        "length": 1,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 56,
+        "start": 600,
+        "length": 0,
+        "insert": " Supplier shall maintain commercial general liability insurance of not less than $500,000 per occurrence.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 70,
+        "start": 4,
+        "length": 11,
+        "insert": "fifteen (15)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 80,
+        "start": 131,
+        "length": 332,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 89,
+        "start": 190,
+        "length": 11,
+        "insert": "three (3)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 94,
+        "start": 414,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-10123f9dd9ef.docx",
+    "index": 278,
+    "edits": [
+      {
+        "type": "inserted_clause",
+        "paragraph": 2,
+        "start": 1156,
+        "length": 0,
+        "insert": " Notwithstanding the foregoing, neither Party's aggregate liability under this Agreement shall exceed the fees paid in the 45 months preceding the claim.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 3,
+        "start": 1524,
+        "length": 0,
+        "insert": " This Agreement shall be governed by the laws of the State of Texas, without regard to conflict of laws principles.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 4,
+        "start": 360,
+        "length": 4,
+        "insert": "should",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 5,
+        "start": 202,
+        "length": 3,
+        "insert": "any",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 6,
+        "start": 101,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 7,
+        "start": 0,
+        "length": 391,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 8,
+        "start": 665,
+        "length": 0,
+        "insert": " Neither Party shall solicit the other Party's employees for 12 months after the Term.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 9,
+        "start": 611,
+        "length": 0,
+        "insert": " Either Party may terminate this Agreement for convenience upon 6 days' prior written notice.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 10,
+        "start": 564,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 11,
+        "start": 163,
+        "length": 219,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-11558902190e.docx",
+    "index": 471,
+    "edits": [
+      {
+        "type": "inserted_clause",
+        "paragraph": 2,
+        "start": 755,
+        "length": 0,
+        "insert": " Neither Party shall solicit the other Party's employees for 45 months after the Term.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 10,
+        "start": 448,
+        "length": 4,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 11,
+        "start": 169,
+        "length": 11,
+        "insert": "fifteen (15)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_strike",
+        "paragraph": 12,
+        "start": 149,
+        "length": 1,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 20,
+        "start": 0,
+        "length": 145,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 22,
+        "start": 49,
+        "length": 4,
+        "insert": "should",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 29,
+        "start": 169,
+        "length": 0,
+        "insert": " Neither Party shall solicit the other Party's employees for 3 months after the Term.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 32,
+        "start": 151,
+        "length": 2,
+        "insert": "45",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 33,
+        "start": 285,
+        "length": 226,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 34,
+        "start": 190,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-1295b04db7d8.docx",
+    "index": 336,
+    "edits": [
+      {
+        "type": "struck_paragraph",
+        "paragraph": 4,
+        "start": 0,
+        "length": 159,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 79,
+        "start": 0,
+        "length": 77,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 83,
+        "start": 211,
+        "length": 0,
+        "insert": " Customer may withhold disputed amounts in good faith pending resolution under Section 8.8.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 93,
+        "start": 5,
+        "length": 7,
+        "insert": null,
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 100,
+        "start": 56,
+        "length": 2,
+        "insert": "21",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 145,
+        "start": 34,
+        "length": 4,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 157,
+        "start": 156,
+        "length": 116,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 159,
+        "start": 48,
+        "length": 2,
+        "insert": "15",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 172,
+        "start": 0,
+        "length": 68,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 209,
+        "start": 94,
+        "length": 0,
+        "insert": " All undisputed invoices shall be paid within 3 days after receipt.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-1460e033ee0e.docx",
+    "index": 303,
+    "edits": [
+      {
+        "type": "inserted_clause",
+        "paragraph": 3,
+        "start": 85,
+        "length": 0,
+        "insert": " Price increases shall not exceed 3 percent in any contract year.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 7,
+        "start": 96,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 10,
+        "start": 1,
+        "length": 3,
+        "insert": "150",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_strike",
+        "paragraph": 12,
+        "start": 224,
+        "length": 1,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 17,
+        "start": 73,
+        "length": 0,
+        "insert": " Customer may withhold disputed amounts in good faith pending resolution under Section 5.4.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 20,
+        "start": 302,
+        "length": 24,
+        "insert": "Proprietary Information",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 24,
+        "start": 96,
+        "length": 194,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 26,
+        "start": 0,
+        "length": 447,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 33,
+        "start": 785,
+        "length": 2,
+        "insert": "90",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 35,
+        "start": 0,
+        "length": 460,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-188837957586.docx",
+    "index": 495,
+    "edits": [
+      {
+        "type": "struck_paragraph",
+        "paragraph": 3,
+        "start": 0,
+        "length": 101,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 21,
+        "start": 5,
+        "length": 8,
+        "insert": null,
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 30,
+        "start": 216,
+        "length": 0,
+        "insert": " Notwithstanding the foregoing, neither Party's aggregate liability under this Agreement shall exceed the fees paid in the 6 months preceding the claim.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 32,
+        "start": 305,
+        "length": 0,
+        "insert": " Service credits shall be Customer's sole remedy for availability below 99 percent.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 49,
+        "start": 11,
+        "length": 11,
+        "insert": "twenty (20)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 56,
+        "start": 497,
+        "length": 385,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 81,
+        "start": 74,
+        "length": 232,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 87,
+        "start": 303,
+        "length": 11,
+        "insert": "twelve (12)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 94,
+        "start": 38,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 108,
+        "start": 38,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-19997b1fd748.docx",
+    "index": 167,
+    "edits": [
+      {
+        "type": "definition_term",
+        "paragraph": 9,
+        "start": 334,
+        "length": 4,
+        "insert": "Initial Term",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 16,
+        "start": 280,
+        "length": 0,
+        "insert": " The obligations in this Section shall survive for 9 years after termination.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 27,
+        "start": 214,
+        "length": 241,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 48,
+        "start": 0,
+        "length": 141,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 56,
+        "start": 131,
+        "length": 11,
+        "insert": "one hundred eighty (180)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 59,
+        "start": 148,
+        "length": 0,
+        "insert": " Customer may withhold disputed amounts in good faith pending resolution under Section 13.1.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 63,
+        "start": 263,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 65,
+        "start": 130,
+        "length": 11,
+        "insert": "one hundred twenty (120)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 79,
+        "start": 496,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 116,
+        "start": 14,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-1bd6afda83d1.docx",
+    "index": 280,
+    "edits": [
+      {
+        "type": "numeral_change",
+        "paragraph": 2,
+        "start": 195,
+        "length": 10,
+        "insert": "twenty (20)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 4,
+        "start": 2525,
+        "length": 10,
+        "insert": "ten (10)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 6,
+        "start": 1560,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 9,
+        "start": 0,
+        "length": 44,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 10,
+        "start": 185,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 12,
+        "start": 202,
+        "length": 129,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-20fc9465057b.docx",
+    "index": 43,
+    "edits": [
+      {
+        "type": "numeral_strike",
+        "paragraph": 2,
+        "start": 355,
+        "length": 1,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 5,
+        "start": 0,
+        "length": 257,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 7,
+        "start": 3095,
+        "length": 4,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 9,
+        "start": 2424,
+        "length": 8,
+        "insert": "fifteen (15)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 11,
+        "start": 2907,
+        "length": 121,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 13,
+        "start": 3640,
+        "length": 11,
+        "insert": "ten (10)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 15,
+        "start": 788,
+        "length": 24,
+        "insert": "Proprietary Information",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 17,
+        "start": 134,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 18,
+        "start": 0,
+        "length": 58,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 20,
+        "start": 0,
+        "length": 58,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-22bf5f270d80.docx",
+    "index": 105,
+    "edits": [
+      {
+        "type": "inserted_clause",
+        "paragraph": 9,
+        "start": 309,
+        "length": 0,
+        "insert": " Notwithstanding the foregoing, neither Party's aggregate liability under this Agreement shall exceed the fees paid in the 90 months preceding the claim.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 10,
+        "start": 21,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 30,
+        "start": 87,
+        "length": 9,
+        "insert": "500,000",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 43,
+        "start": 142,
+        "length": 147,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 49,
+        "start": 137,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 56,
+        "start": 184,
+        "length": 0,
+        "insert": " All undisputed invoices shall be paid within 9 days after receipt.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 59,
+        "start": 9,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 60,
+        "start": 0,
+        "length": 93,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 88,
+        "start": 153,
+        "length": 2,
+        "insert": "100",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 91,
+        "start": 334,
+        "length": 71,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-244431c03ec9.docx",
+    "index": 340,
+    "edits": [
+      {
+        "type": "word_internal",
+        "paragraph": 15,
+        "start": 167,
+        "length": 4,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 21,
+        "start": 5,
+        "length": 10,
+        "insert": null,
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 52,
+        "start": 42,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 55,
+        "start": 787,
+        "length": 0,
+        "insert": " Any audit under this Section shall be conducted no more than once in any 3-month period.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 84,
+        "start": 377,
+        "length": 0,
+        "insert": " Supplier shall maintain commercial general liability insurance of not less than $5000,000 per occurrence.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 99,
+        "start": 2449,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 110,
+        "start": 440,
+        "length": 305,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 115,
+        "start": 30,
+        "length": 11,
+        "insert": "ten (10)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 129,
+        "start": 724,
+        "length": 7,
+        "insert": "sixty (60)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 142,
+        "start": 0,
+        "length": 229,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-2d39357b1600.docx",
+    "index": 160,
+    "edits": [
+      {
+        "type": "numeral_change",
+        "paragraph": 12,
+        "start": 1723,
+        "length": 2,
+        "insert": "45",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 13,
+        "start": 239,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 16,
+        "start": 0,
+        "length": 468,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 19,
+        "start": 215,
+        "length": 2,
+        "insert": "90",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 20,
+        "start": 170,
+        "length": 0,
+        "insert": " This Agreement shall be governed by the laws of the State of New York, without regard to conflict of laws principles.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 22,
+        "start": 33,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 23,
+        "start": 405,
+        "length": 0,
+        "insert": " Service credits shall be Customer's sole remedy for availability below 99 percent.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 40,
+        "start": 0,
+        "length": 203,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-303fb6bc7259.docx",
+    "index": 81,
+    "edits": [
+      {
+        "type": "modal_swap",
+        "paragraph": 3,
+        "start": 66,
+        "length": 3,
+        "insert": "any",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 4,
+        "start": 468,
+        "length": 7,
+        "insert": null,
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 11,
+        "start": 90,
+        "length": 8,
+        "insert": "thirty (30)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 13,
+        "start": 192,
+        "length": 2,
+        "insert": "24",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 17,
+        "start": 0,
+        "length": 244,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 20,
+        "start": 485,
+        "length": 0,
+        "insert": " All undisputed invoices shall be paid within 3 days after receipt.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 22,
+        "start": 677,
+        "length": 0,
+        "insert": " Neither Party shall solicit the other Party's employees for 6 months after the Term.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 26,
+        "start": 371,
+        "length": 99,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 29,
+        "start": 0,
+        "length": 299,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 32,
+        "start": 513,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-34aa01d34bde.docx",
+    "index": 135,
+    "edits": [
+      {
+        "type": "definition_term",
+        "paragraph": 2,
+        "start": 27,
+        "length": 9,
+        "insert": "Master Agreement",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 9,
+        "start": 913,
+        "length": 123,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_strike",
+        "paragraph": 12,
+        "start": 330,
+        "length": 1,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 14,
+        "start": 122,
+        "length": 9,
+        "insert": "one hundred eighty (180)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 30,
+        "start": 149,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 55,
+        "start": 684,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 98,
+        "start": 350,
+        "length": 0,
+        "insert": " The obligations in this Section shall survive for 18 years after termination.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 116,
+        "start": 512,
+        "length": 10,
+        "insert": "three (3)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 128,
+        "start": 0,
+        "length": 450,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 154,
+        "start": 302,
+        "length": 0,
+        "insert": " Customer may withhold disputed amounts in good faith pending resolution under Section 4.4.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-372b2c82b333.docx",
+    "index": 235,
+    "edits": [
+      {
+        "type": "struck_paragraph",
+        "paragraph": 5,
+        "start": 0,
+        "length": 68,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 7,
+        "start": 0,
+        "length": 225,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 9,
+        "start": 1,
+        "length": 24,
+        "insert": "Proprietary Information",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 10,
+        "start": 459,
+        "length": 0,
+        "insert": " This Agreement shall be governed by the laws of the State of California, without regard to conflict of laws principles.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 15,
+        "start": 2084,
+        "length": 4,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 16,
+        "start": 417,
+        "length": 115,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 20,
+        "start": 166,
+        "length": 1,
+        "insert": "5",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 22,
+        "start": 49,
+        "length": 2,
+        "insert": "56",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 26,
+        "start": 1076,
+        "length": 0,
+        "insert": " Any audit under this Section shall be conducted no more than once in any 6-month period.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 28,
+        "start": 1553,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-3816e40deb2b.docx",
+    "index": 285,
+    "edits": [
+      {
+        "type": "definition_term",
+        "paragraph": 3,
+        "start": 605,
+        "length": 8,
+        "insert": null,
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 4,
+        "start": 533,
+        "length": 0,
+        "insert": " All undisputed invoices shall be paid within 3 days after receipt.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 6,
+        "start": 48,
+        "length": 276,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 7,
+        "start": 39,
+        "length": 131,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 8,
+        "start": 831,
+        "length": 0,
+        "insert": " Supplier shall maintain commercial general liability insurance of not less than $500,000 per occurrence.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 9,
+        "start": 144,
+        "length": 0,
+        "insert": " Supplier shall maintain commercial general liability insurance of not less than $1000,000 per occurrence.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 12,
+        "start": 0,
+        "length": 53,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-384a4a262a52.docx",
+    "index": 325,
+    "edits": [
+      {
+        "type": "inserted_clause",
+        "paragraph": 8,
+        "start": 559,
+        "length": 0,
+        "insert": " Either Party may terminate this Agreement for convenience upon 6 days' prior written notice.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 15,
+        "start": 0,
+        "length": 427,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 18,
+        "start": 0,
+        "length": 377,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 21,
+        "start": 54,
+        "length": 4,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 22,
+        "start": 190,
+        "length": 229,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 25,
+        "start": 18,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 34,
+        "start": 343,
+        "length": 12,
+        "insert": "one hundred eighty (180)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 38,
+        "start": 86,
+        "length": 9,
+        "insert": "thirty (30)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 48,
+        "start": 937,
+        "length": 0,
+        "insert": " Customer may withhold disputed amounts in good faith pending resolution under Section 8.5.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 61,
+        "start": 49,
+        "length": 9,
+        "insert": "Master Agreement",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-3a341a04a22f.docx",
+    "index": 107,
+    "edits": [
+      {
+        "type": "inserted_clause",
+        "paragraph": 3,
+        "start": 501,
+        "length": 0,
+        "insert": " Price increases shall not exceed 3 percent in any contract year.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 8,
+        "start": 83,
+        "length": 4,
+        "insert": null,
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 21,
+        "start": 175,
+        "length": 3,
+        "insert": "any",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 37,
+        "start": 490,
+        "length": 0,
+        "insert": " All undisputed invoices shall be paid within 45 days after receipt.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 43,
+        "start": 162,
+        "length": 8,
+        "insert": "one hundred twenty (120)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 52,
+        "start": 434,
+        "length": 7,
+        "insert": "1,000,000",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 63,
+        "start": 0,
+        "length": 403,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 71,
+        "start": 1039,
+        "length": 0,
+        "insert": " The receiving Party shall return or destroy all Confidential Information within 90 days after a written request.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 79,
+        "start": 202,
+        "length": 96,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 83,
+        "start": 629,
+        "length": 0,
+        "insert": " Either Party may terminate this Agreement for convenience upon 24 days' prior written notice.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-3a8af2b3f318.docx",
+    "index": 379,
+    "edits": [
+      {
+        "type": "definition_term",
+        "paragraph": 3,
+        "start": 167,
+        "length": 3,
+        "insert": null,
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 56,
+        "start": 519,
+        "length": 11,
+        "insert": "ten (10)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 68,
+        "start": 111,
+        "length": 11,
+        "insert": "fifteen (15)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_strike",
+        "paragraph": 94,
+        "start": 338,
+        "length": 1,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 105,
+        "start": 1082,
+        "length": 0,
+        "insert": " Supplier shall maintain commercial general liability insurance of not less than $2000,000 per occurrence.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 126,
+        "start": 363,
+        "length": 230,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 130,
+        "start": 288,
+        "length": 4,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 141,
+        "start": 119,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 152,
+        "start": 705,
+        "length": 0,
+        "insert": " Any audit under this Section shall be conducted no more than once in any 45-month period.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 179,
+        "start": 0,
+        "length": 256,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-3d45d712075d.docx",
+    "index": 377,
+    "edits": [
+      {
+        "type": "numeral_strike",
+        "paragraph": 9,
+        "start": 580,
+        "length": 1,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 11,
+        "start": 244,
+        "length": 11,
+        "insert": "twelve (12)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 12,
+        "start": 29,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 13,
+        "start": 1225,
+        "length": 11,
+        "insert": "forty-five (45)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 20,
+        "start": 433,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 24,
+        "start": 695,
+        "length": 10,
+        "insert": null,
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 31,
+        "start": 448,
+        "length": 0,
+        "insert": " All undisputed invoices shall be paid within 45 days after receipt.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 38,
+        "start": 613,
+        "length": 0,
+        "insert": " Price increases shall not exceed 5 percent in any contract year.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 40,
+        "start": 0,
+        "length": 239,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 43,
+        "start": 34,
+        "length": 217,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-3ded74492247.docx",
+    "index": 388,
+    "edits": [
+      {
+        "type": "struck_sentence",
+        "paragraph": 2,
+        "start": 218,
+        "length": 133,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 5,
+        "start": 329,
+        "length": 4,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 7,
+        "start": 102,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 8,
+        "start": 34,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 9,
+        "start": 307,
+        "length": 0,
+        "insert": " The obligations in this Section shall survive for 45 years after termination.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 10,
+        "start": 212,
+        "length": 0,
+        "insert": " Supplier shall maintain commercial general liability insurance of not less than $2000,000 per occurrence.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 12,
+        "start": 0,
+        "length": 353,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 13,
+        "start": 190,
+        "length": 0,
+        "insert": " Customer may withhold disputed amounts in good faith pending resolution under Section 11.6.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 14,
+        "start": 81,
+        "length": 3,
+        "insert": "any",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 15,
+        "start": 39,
+        "length": 8,
+        "insert": null,
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-3e004e91c97a.docx",
+    "index": 222,
+    "edits": [
+      {
+        "type": "inserted_clause",
+        "paragraph": 3,
+        "start": 556,
+        "length": 0,
+        "insert": " The receiving Party shall return or destroy all Confidential Information within 45 days after a written request.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 6,
+        "start": 5,
+        "length": 8,
+        "insert": null,
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 20,
+        "start": 156,
+        "length": 0,
+        "insert": " Price increases shall not exceed 7 percent in any contract year.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 25,
+        "start": 279,
+        "length": 7,
+        "insert": "three (3)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 29,
+        "start": 137,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 31,
+        "start": 0,
+        "length": 350,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 36,
+        "start": 343,
+        "length": 11,
+        "insert": "six (6)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 40,
+        "start": 474,
+        "length": 0,
+        "insert": " The receiving Party shall return or destroy all Confidential Information within 30 days after a written request.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 42,
+        "start": 58,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 46,
+        "start": 834,
+        "length": 119,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-3e157306bccf.docx",
+    "index": 76,
+    "edits": [
+      {
+        "type": "word_internal",
+        "paragraph": 4,
+        "start": 2072,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 10,
+        "start": 183,
+        "length": 0,
+        "insert": " Any audit under this Section shall be conducted no more than once in any 30-month period.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 11,
+        "start": 69,
+        "length": 0,
+        "insert": " Supplier shall maintain commercial general liability insurance of not less than $2000,000 per occurrence.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 12,
+        "start": 210,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 13,
+        "start": 663,
+        "length": 9,
+        "insert": "one hundred twenty (120)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 14,
+        "start": 507,
+        "length": 216,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 16,
+        "start": 339,
+        "length": 199,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 17,
+        "start": 1131,
+        "length": 3,
+        "insert": "any",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 19,
+        "start": 60,
+        "length": 8,
+        "insert": "ten (10)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 33,
+        "start": 0,
+        "length": 150,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-43ab152a17a1.docx",
+    "index": 1,
+    "edits": [
+      {
+        "type": "definition_term",
+        "paragraph": 5,
+        "start": 87,
+        "length": 4,
+        "insert": null,
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 16,
+        "start": 261,
+        "length": 129,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 50,
+        "start": 49,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 56,
+        "start": 0,
+        "length": 184,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 64,
+        "start": 105,
+        "length": 0,
+        "insert": " The obligations in this Section shall survive for 18 years after termination.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 115,
+        "start": 335,
+        "length": 2,
+        "insert": "90",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 133,
+        "start": 0,
+        "length": 128,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 148,
+        "start": 1894,
+        "length": 1,
+        "insert": "9",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "modal_swap",
+        "paragraph": 180,
+        "start": 4,
+        "length": 3,
+        "insert": "any",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 198,
+        "start": 127,
+        "length": 0,
+        "insert": " Price increases shall not exceed 4 percent in any contract year.",
+        "authors": {
+          "ins": "Counterparty Counsel"
+        }
+      }
+    ]
+  },
+  {
+    "file": "cuad-43f1872596fe.docx",
+    "index": 89,
+    "edits": [
+      {
+        "type": "modal_swap",
+        "paragraph": 11,
+        "start": 23,
+        "length": 5,
+        "insert": "may",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_paragraph",
+        "paragraph": 14,
+        "start": 0,
+        "length": 144,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 19,
+        "start": 837,
+        "length": 178,
+        "insert": "",
+        "authors": {
+          "del": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 22,
+        "start": 330,
+        "length": 10,
+        "insert": "fifteen (15)",
+        "authors": {
+          "del": "Customer Legal",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "struck_sentence",
+        "paragraph": 24,
+        "start": 42,
+        "length": 441,
+        "insert": "",
+        "authors": {
+          "del": "Customer Legal"
+        }
+      },
+      {
+        "type": "word_internal",
+        "paragraph": 25,
+        "start": 0,
+        "length": 0,
+        "insert": "non-",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 28,
+        "start": 328,
+        "length": 0,
+        "insert": " Service credits shall be Customer's sole remedy for availability below 98 percent.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "numeral_change",
+        "paragraph": 31,
+        "start": 1091,
+        "length": 11,
+        "insert": "one hundred eighty (180)",
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Counterparty Counsel"
+        }
+      },
+      {
+        "type": "definition_term",
+        "paragraph": 32,
+        "start": 1104,
+        "length": 9,
+        "insert": null,
+        "authors": {
+          "del": "Counterparty Counsel",
+          "ins": "Customer Legal"
+        }
+      },
+      {
+        "type": "inserted_clause",
+        "paragraph": 39,
+        "start": 182,
+        "length": 0,
+        "insert": " The obligations in this Section shall survive for 6 years after termination.",
+        "authors": {
+          "ins": "Customer Legal"
+        }
+      }
+    ]
+  }
+]

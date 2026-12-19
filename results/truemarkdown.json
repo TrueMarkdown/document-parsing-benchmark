@@ -1,0 +1,7463 @@
+{
+  "summary": {
+    "legal": {
+      "any_span": [
+        344,
+        393
+      ],
+      "all_spans": [
+        305,
+        393
+      ],
+      "all_questions_any": [
+        64,
+        100
+      ]
+    },
+    "finance.docx": {
+      "exact_grid": [
+        80,
+        80
+      ],
+      "first_row": [
+        80,
+        80
+      ],
+      "rows": [
+        781,
+        781
+      ],
+      "paragraphs": [
+        301,
+        323
+      ],
+      "answer_strings": [
+        271,
+        273
+      ],
+      "cells": [
+        2499,
+        2499
+      ],
+      "labeled_cells": [
+        869,
+        869
+      ]
+    },
+    "finance.pdf": {
+      "exact_grid": [
+        66,
+        80
+      ],
+      "first_row": [
+        80,
+        80
+      ],
+      "rows": [
+        720,
+        779
+      ],
+      "paragraphs": [
+        381,
+        386
+      ],
+      "answer_strings": [
+        270,
+        276
+      ],
+      "cells": [
+        2336,
+        2498
+      ],
+      "labeled_cells": [
+        853,
+        941
+      ]
+    },
+    "redline": {
+      "ins_recall": [
+        195,
+        195
+      ],
+      "ins_precision": [
+        195,
+        195
+      ],
+      "del_recall": [
+        195,
+        202
+      ],
+      "del_precision": [
+        195,
+        202
+      ],
+      "changes_recall": [
+        284,
+        284
+      ],
+      "changes_precision": [
+        284,
+        284
+      ],
+      "revisions_recall": [
+        397,
+        397
+      ],
+      "revisions_precision": [
+        397,
+        397
+      ],
+      "live_edits": [
+        245,
+        284
+      ]
+    }
+  },
+  "documents": {
+    "legal-001.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-002.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-003.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-004.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-005.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-006.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-007.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-008.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-009.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-010.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-011.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-012.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-013.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-014.pdf": {
+      "any_span": [
+        2,
+        3
+      ],
+      "all_spans": [
+        2,
+        3
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-015.pdf": {
+      "any_span": [
+        3,
+        3
+      ],
+      "all_spans": [
+        3,
+        3
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-016.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-017.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-018.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-019.pdf": {
+      "any_span": [
+        2,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-020.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-021.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-022.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-023.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-024.pdf": {
+      "any_span": [
+        2,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-025.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-026.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-027.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-028.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-029.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-030.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-031.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-032.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-033.pdf": {
+      "any_span": [
+        1,
+        4
+      ],
+      "all_spans": [
+        1,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-034.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-035.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-036.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-037.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-038.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-039.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-040.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-041.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-042.pdf": {
+      "any_span": [
+        3,
+        3
+      ],
+      "all_spans": [
+        3,
+        3
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-043.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-044.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-045.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-046.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-047.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-048.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-049.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-050.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-051.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-052.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-053.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-054.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-055.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-056.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-057.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-058.pdf": {
+      "any_span": [
+        2,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-059.pdf": {
+      "any_span": [
+        3,
+        3
+      ],
+      "all_spans": [
+        2,
+        3
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-060.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-061.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-062.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-063.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-064.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-065.pdf": {
+      "any_span": [
+        1,
+        4
+      ],
+      "all_spans": [
+        1,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-066.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-067.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-068.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-069.pdf": {
+      "any_span": [
+        2,
+        3
+      ],
+      "all_spans": [
+        2,
+        3
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-070.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-071.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-072.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-073.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-074.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-075.pdf": {
+      "any_span": [
+        2,
+        4
+      ],
+      "all_spans": [
+        1,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-076.pdf": {
+      "any_span": [
+        2,
+        4
+      ],
+      "all_spans": [
+        1,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-077.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-078.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-079.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-080.pdf": {
+      "any_span": [
+        2,
+        4
+      ],
+      "all_spans": [
+        1,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-081.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-082.pdf": {
+      "any_span": [
+        1,
+        4
+      ],
+      "all_spans": [
+        0,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-083.pdf": {
+      "any_span": [
+        2,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-084.pdf": {
+      "any_span": [
+        2,
+        3
+      ],
+      "all_spans": [
+        1,
+        3
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-085.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-086.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-087.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-088.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-089.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-090.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        2,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-091.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-092.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-093.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-094.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        1,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-095.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        1,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-096.pdf": {
+      "any_span": [
+        3,
+        3
+      ],
+      "all_spans": [
+        3,
+        3
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-097.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "legal-098.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-099.pdf": {
+      "any_span": [
+        4,
+        4
+      ],
+      "all_spans": [
+        4,
+        4
+      ],
+      "all_questions_any": [
+        1,
+        1
+      ]
+    },
+    "legal-100.pdf": {
+      "any_span": [
+        3,
+        4
+      ],
+      "all_spans": [
+        3,
+        4
+      ],
+      "all_questions_any": [
+        0,
+        1
+      ]
+    },
+    "tatqa_0000_3ffd9053.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        16,
+        16
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0001_53474060.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        18,
+        18
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        56,
+        56
+      ],
+      "labeled_cells": [
+        12,
+        12
+      ]
+    },
+    "tatqa_0004_f8ac9ddd.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        16,
+        16
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0006_789efd09.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        23,
+        23
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0007_403df8e0.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        14,
+        17
+      ],
+      "paragraphs": [
+        7,
+        7
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        54,
+        66
+      ],
+      "labeled_cells": [
+        36,
+        45
+      ]
+    },
+    "tatqa_0008_77d8e381.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        15
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        50,
+        54
+      ],
+      "labeled_cells": [
+        31,
+        35
+      ]
+    },
+    "tatqa_0009_644a6917.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        10,
+        10
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        22,
+        22
+      ],
+      "labeled_cells": [
+        5,
+        5
+      ]
+    },
+    "tatqa_0012_1c9e6c58.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        18,
+        18
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        51,
+        51
+      ],
+      "labeled_cells": [
+        22,
+        22
+      ]
+    },
+    "tatqa_0013_8749fc7b.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        16,
+        16
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        96,
+        96
+      ],
+      "labeled_cells": [
+        75,
+        75
+      ]
+    },
+    "tatqa_0015_386352cf.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        12,
+        12
+      ],
+      "paragraphs": [
+        1,
+        4
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        33,
+        33
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0016_285a1ced.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        3,
+        4
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        19,
+        19
+      ],
+      "labeled_cells": [
+        12,
+        12
+      ]
+    },
+    "tatqa_0017_c3d2669c.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        10,
+        12
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        40,
+        48
+      ],
+      "labeled_cells": [
+        27,
+        33
+      ]
+    },
+    "tatqa_0018_5127ef77.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        29,
+        29
+      ],
+      "labeled_cells": [
+        10,
+        10
+      ]
+    },
+    "tatqa_0019_b3f4d2dd.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        10,
+        10
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        27,
+        27
+      ],
+      "labeled_cells": [
+        8,
+        8
+      ]
+    },
+    "tatqa_0020_0f012382.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        4,
+        4
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        10,
+        10
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0021_13bb283b.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        16
+      ],
+      "paragraphs": [
+        12,
+        12
+      ],
+      "answer_strings": [
+        3,
+        4
+      ],
+      "cells": [
+        28,
+        64
+      ],
+      "labeled_cells": [
+        18,
+        45
+      ]
+    },
+    "tatqa_0022_8692f92d.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        17,
+        17
+      ],
+      "paragraphs": [
+        15,
+        15
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        52,
+        52
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "tatqa_0025_5edfd497.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        21,
+        21
+      ],
+      "labeled_cells": [
+        10,
+        10
+      ]
+    },
+    "tatqa_0028_00a5764e.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        7,
+        8
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        21,
+        21
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "tatqa_0029_b05fde22.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        19,
+        19
+      ],
+      "labeled_cells": [
+        10,
+        10
+      ]
+    },
+    "tatqa_0030_68bafc82.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        16,
+        16
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        53,
+        53
+      ],
+      "labeled_cells": [
+        11,
+        11
+      ]
+    },
+    "tatqa_0031_bcbd7783.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        20,
+        20
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        30,
+        30
+      ],
+      "labeled_cells": [
+        20,
+        20
+      ]
+    },
+    "tatqa_0035_361835e5.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        2,
+        6
+      ],
+      "paragraphs": [
+        9,
+        9
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        13,
+        17
+      ],
+      "labeled_cells": [
+        0,
+        3
+      ]
+    },
+    "tatqa_0037_8ba4089b.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        15,
+        15
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0038_75c4ce3e.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        3,
+        13
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        5,
+        42
+      ],
+      "labeled_cells": [
+        0,
+        9
+      ]
+    },
+    "tatqa_0039_e8a14965.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        12,
+        12
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0042_9989ca79.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        19,
+        19
+      ],
+      "paragraphs": [
+        7,
+        7
+      ],
+      "answer_strings": [
+        5,
+        5
+      ],
+      "cells": [
+        66,
+        66
+      ],
+      "labeled_cells": [
+        45,
+        45
+      ]
+    },
+    "tatqa_0046_e71199c7.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        12,
+        12
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "tatqa_0047_d476a981.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        27,
+        27
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        62,
+        62
+      ],
+      "labeled_cells": [
+        28,
+        28
+      ]
+    },
+    "tatqa_0049_65264b50.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        14,
+        14
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        57,
+        57
+      ],
+      "labeled_cells": [
+        8,
+        8
+      ]
+    },
+    "tatqa_0052_d58cd518.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        4,
+        4
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        12,
+        12
+      ],
+      "labeled_cells": [
+        2,
+        2
+      ]
+    },
+    "tatqa_0057_1c48b8a3.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        28,
+        28
+      ],
+      "labeled_cells": [
+        7,
+        7
+      ]
+    },
+    "tatqa_0058_34f239a7.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        12,
+        12
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        33,
+        33
+      ],
+      "labeled_cells": [
+        10,
+        10
+      ]
+    },
+    "tatqa_0060_97b55a6f.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        34,
+        34
+      ],
+      "labeled_cells": [
+        7,
+        7
+      ]
+    },
+    "tatqa_0061_6abeb5d3.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        2,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        13,
+        13
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0062_da44d518.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        22,
+        22
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0066_65cde743.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        12,
+        12
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        36,
+        36
+      ],
+      "labeled_cells": [
+        22,
+        22
+      ]
+    },
+    "tatqa_0068_15348b2f.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        8,
+        8
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        12,
+        12
+      ]
+    },
+    "tatqa_0071_a7a7ede0.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        12,
+        12
+      ]
+    },
+    "tatqa_0073_914fca09.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        1,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        31,
+        31
+      ],
+      "labeled_cells": [
+        10,
+        10
+      ]
+    },
+    "tatqa_0075_1aa69af8.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        16,
+        16
+      ],
+      "paragraphs": [
+        4,
+        5
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        40,
+        40
+      ],
+      "labeled_cells": [
+        11,
+        11
+      ]
+    },
+    "tatqa_0076_62425e9b.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        18,
+        18
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        65,
+        65
+      ],
+      "labeled_cells": [
+        15,
+        15
+      ]
+    },
+    "tatqa_0080_6d9e104c.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        22,
+        22
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "tatqa_0081_b224a7d4.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        7,
+        7
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        18,
+        18
+      ],
+      "labeled_cells": [
+        5,
+        5
+      ]
+    },
+    "tatqa_0084_f5cab3e6.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        1,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        29,
+        29
+      ],
+      "labeled_cells": [
+        8,
+        8
+      ]
+    },
+    "tatqa_0086_ece5c810.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        4,
+        4
+      ],
+      "paragraphs": [
+        3,
+        4
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        9,
+        9
+      ],
+      "labeled_cells": [
+        2,
+        2
+      ]
+    },
+    "tatqa_0087_502dd70a.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        9
+      ],
+      "paragraphs": [
+        4,
+        5
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        26,
+        30
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "tatqa_0088_9afaa852.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        27,
+        27
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        74,
+        74
+      ],
+      "labeled_cells": [
+        23,
+        23
+      ]
+    },
+    "tatqa_0091_8edfdb1c.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        9,
+        9
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        21,
+        21
+      ],
+      "labeled_cells": [
+        12,
+        12
+      ]
+    },
+    "tatqa_0092_93f11a3d.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        13,
+        13
+      ],
+      "paragraphs": [
+        8,
+        8
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        33,
+        33
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "tatqa_0093_b24ee687.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        4,
+        6
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        28,
+        28
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0096_d7a538e8.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        18,
+        18
+      ],
+      "labeled_cells": [
+        5,
+        5
+      ]
+    },
+    "tatqa_0097_073a0021.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        16,
+        16
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        80,
+        80
+      ],
+      "labeled_cells": [
+        10,
+        10
+      ]
+    },
+    "tatqa_0100_af31958a.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        22,
+        22
+      ],
+      "labeled_cells": [
+        5,
+        5
+      ]
+    },
+    "tatqa_0101_56506759.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        16,
+        16
+      ],
+      "labeled_cells": [
+        9,
+        9
+      ]
+    },
+    "tatqa_0105_fd7e14ed.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        18,
+        18
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        39,
+        39
+      ],
+      "labeled_cells": [
+        16,
+        16
+      ]
+    },
+    "tatqa_0108_39fda147.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0109_00addb09.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        12,
+        12
+      ],
+      "paragraphs": [
+        8,
+        8
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        57,
+        57
+      ],
+      "labeled_cells": [
+        32,
+        32
+      ]
+    },
+    "tatqa_0110_ec3603ca.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        10,
+        10
+      ],
+      "paragraphs": [
+        8,
+        8
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        37,
+        37
+      ],
+      "labeled_cells": [
+        9,
+        9
+      ]
+    },
+    "tatqa_0111_d4d2731b.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        16,
+        16
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0112_79a8ddc2.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        4,
+        4
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        12,
+        12
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "tatqa_0113_b42dd0bb.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        15,
+        15
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        50,
+        50
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "tatqa_0115_47aef271.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        22,
+        22
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0116_26d46b77.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        10,
+        10
+      ]
+    },
+    "tatqa_0118_02a7787e.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        7,
+        7
+      ],
+      "answer_strings": [
+        2,
+        3
+      ],
+      "cells": [
+        18,
+        18
+      ],
+      "labeled_cells": [
+        9,
+        9
+      ]
+    },
+    "tatqa_0119_cf49db0f.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        14,
+        14
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        36,
+        36
+      ],
+      "labeled_cells": [
+        11,
+        11
+      ]
+    },
+    "tatqa_0120_7d228e82.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        10,
+        10
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        24,
+        24
+      ],
+      "labeled_cells": [
+        12,
+        12
+      ]
+    },
+    "tatqa_0123_a190aaec.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        10,
+        10
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        27,
+        27
+      ],
+      "labeled_cells": [
+        8,
+        8
+      ]
+    },
+    "tatqa_0125_b6fa85a0.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        29,
+        29
+      ],
+      "labeled_cells": [
+        18,
+        18
+      ]
+    },
+    "tatqa_0126_577a9bb6.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        8
+      ],
+      "paragraphs": [
+        9,
+        9
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        24,
+        28
+      ],
+      "labeled_cells": [
+        5,
+        6
+      ]
+    },
+    "tatqa_0128_aea0cfae.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        7,
+        7
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        15,
+        15
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0129_1fc1784c.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        23,
+        23
+      ],
+      "labeled_cells": [
+        8,
+        8
+      ]
+    },
+    "tatqa_0130_37fc1d68.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0131_2e0e3d40.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        12,
+        12
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0132_80e4cf21.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        1,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        17,
+        17
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0134_7fa11b39.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        19,
+        19
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0135_89cf13a2.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        25,
+        25
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0137_879fb3ae.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        25,
+        25
+      ],
+      "labeled_cells": [
+        16,
+        16
+      ]
+    },
+    "tatqa_0138_ef1f83ac.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        4,
+        4
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        2,
+        4
+      ],
+      "cells": [
+        16,
+        16
+      ],
+      "labeled_cells": [
+        9,
+        9
+      ]
+    },
+    "tatqa_0141_001e29d7.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        14,
+        14
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0142_0027cf6e.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        14,
+        14
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        55,
+        55
+      ],
+      "labeled_cells": [
+        39,
+        39
+      ]
+    },
+    "tatqa_0144_4c2f88e1.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        10,
+        10
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        36,
+        36
+      ],
+      "labeled_cells": [
+        8,
+        8
+      ]
+    },
+    "tatqa_0147_6455b0fa.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        32,
+        32
+      ],
+      "labeled_cells": [
+        7,
+        7
+      ]
+    },
+    "tatqa_0148_cca95e4f.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        35,
+        35
+      ],
+      "labeled_cells": [
+        24,
+        24
+      ]
+    },
+    "tatqa_0151_b1b21d4c.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        3,
+        4
+      ],
+      "answer_strings": [
+        6,
+        6
+      ],
+      "cells": [
+        36,
+        36
+      ],
+      "labeled_cells": [
+        5,
+        5
+      ]
+    },
+    "tatqa_0152_d0810768.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        17,
+        17
+      ],
+      "labeled_cells": [
+        10,
+        10
+      ]
+    },
+    "tatqa_0153_f6dd98fe.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        16,
+        16
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        43,
+        43
+      ],
+      "labeled_cells": [
+        13,
+        13
+      ]
+    },
+    "tatqa_0156_4bf2b6c8.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        12,
+        14
+      ],
+      "answer_strings": [
+        2,
+        3
+      ],
+      "cells": [
+        24,
+        24
+      ],
+      "labeled_cells": [
+        14,
+        14
+      ]
+    },
+    "tatqa_0157_fb333978.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        21,
+        21
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0158_fa0d7378.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        15,
+        15
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0159_921148c5.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        10,
+        10
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        24,
+        24
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0161_88f5faa2.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0163_139e8d2d.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        25,
+        25
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0165_329e3ff5.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        34,
+        34
+      ],
+      "labeled_cells": [
+        7,
+        7
+      ]
+    },
+    "tatqa_0167_cac80246.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        29,
+        29
+      ],
+      "labeled_cells": [
+        10,
+        10
+      ]
+    },
+    "tatqa_0170_561569ae.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        17,
+        17
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        42,
+        42
+      ],
+      "labeled_cells": [
+        12,
+        12
+      ]
+    },
+    "tatqa_0171_8b2c7a63.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        15,
+        15
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        43,
+        43
+      ],
+      "labeled_cells": [
+        26,
+        26
+      ]
+    },
+    "tatqa_0175_890a7843.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        25,
+        25
+      ],
+      "labeled_cells": [
+        14,
+        14
+      ]
+    },
+    "tatqa_0176_467f55db.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        7
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        17,
+        20
+      ],
+      "labeled_cells": [
+        9,
+        12
+      ]
+    },
+    "tatqa_0177_46466da8.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        21,
+        21
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        56,
+        56
+      ],
+      "labeled_cells": [
+        17,
+        17
+      ]
+    },
+    "tatqa_0178_424c1a41.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0179_704b5994.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        17
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        13,
+        42
+      ],
+      "labeled_cells": [
+        6,
+        22
+      ]
+    },
+    "tatqa_0180_1cacb8a3.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        12,
+        12
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        28,
+        28
+      ],
+      "labeled_cells": [
+        12,
+        12
+      ]
+    },
+    "tatqa_0181_f84f55c4.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        8
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        29,
+        32
+      ],
+      "labeled_cells": [
+        18,
+        21
+      ]
+    },
+    "tatqa_0182_ed99123e.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        22,
+        22
+      ],
+      "paragraphs": [
+        11,
+        11
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        107,
+        107
+      ],
+      "labeled_cells": [
+        17,
+        17
+      ]
+    },
+    "tatqa_0183_2bc7fad1.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        17,
+        24
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        44,
+        60
+      ],
+      "labeled_cells": [
+        13,
+        18
+      ]
+    },
+    "tatqa_0188_5b874c83.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        15,
+        15
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0189_fe20d447.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        12,
+        12
+      ]
+    },
+    "tatqa_0190_736f65a8.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        6
+      ],
+      "paragraphs": [
+        9,
+        9
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        34,
+        35
+      ],
+      "labeled_cells": [
+        19,
+        20
+      ]
+    },
+    "tatqa_0191_d8d5f6c9.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        29,
+        29
+      ],
+      "labeled_cells": [
+        15,
+        15
+      ]
+    },
+    "tatqa_0192_1ccf32ea.pdf": {
+      "exact_grid": [
+        0,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        9
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        24,
+        25
+      ],
+      "labeled_cells": [
+        13,
+        14
+      ]
+    },
+    "tatqa_0193_44c7c9ef.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        10,
+        10
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        29,
+        29
+      ],
+      "labeled_cells": [
+        18,
+        18
+      ]
+    },
+    "tatqa_0197_88097457.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        24,
+        24
+      ],
+      "labeled_cells": [
+        15,
+        15
+      ]
+    },
+    "tatqa_0198_41abd239.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        4,
+        4
+      ],
+      "paragraphs": [
+        8,
+        8
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        12,
+        12
+      ],
+      "labeled_cells": [
+        2,
+        2
+      ]
+    },
+    "tatqa_0199_8dce706b.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        16,
+        16
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0200_bea3f426.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        10,
+        10
+      ],
+      "paragraphs": [
+        8,
+        8
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        49,
+        49
+      ],
+      "labeled_cells": [
+        36,
+        36
+      ]
+    },
+    "tatqa_0203_13d33e02.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        15,
+        15
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        66,
+        66
+      ],
+      "labeled_cells": [
+        48,
+        48
+      ]
+    },
+    "tatqa_0205_63a1e75f.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        16,
+        16
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        2,
+        3
+      ],
+      "cells": [
+        38,
+        38
+      ],
+      "labeled_cells": [
+        20,
+        20
+      ]
+    },
+    "tatqa_0207_ecbdd061.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        12,
+        12
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        41,
+        41
+      ],
+      "labeled_cells": [
+        9,
+        9
+      ]
+    },
+    "tatqa_0208_8217d51e.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        21,
+        21
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0210_9e0ae25d.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0211_61b146df.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0212_25b58dc8.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        22,
+        22
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        61,
+        61
+      ],
+      "labeled_cells": [
+        19,
+        19
+      ]
+    },
+    "tatqa_0213_946c64c4.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        8,
+        8
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        29,
+        29
+      ],
+      "labeled_cells": [
+        7,
+        7
+      ]
+    },
+    "tatqa_0216_0f04b820.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        15,
+        15
+      ],
+      "paragraphs": [
+        8,
+        8
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        41,
+        41
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "tatqa_0217_e3ad8352.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        26,
+        26
+      ],
+      "labeled_cells": [
+        5,
+        5
+      ]
+    },
+    "tatqa_0219_354bb757.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        2,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        32,
+        32
+      ],
+      "labeled_cells": [
+        7,
+        7
+      ]
+    },
+    "tatqa_0222_ec8d8bf5.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        36,
+        36
+      ],
+      "labeled_cells": [
+        24,
+        24
+      ]
+    },
+    "tatqa_0223_4670cbd8.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        34,
+        34
+      ],
+      "labeled_cells": [
+        8,
+        8
+      ]
+    },
+    "tatqa_0224_d62ea892.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        16,
+        16
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0226_3661fba5.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        0,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        19,
+        19
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0227_c6df9f0a.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        1,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        16,
+        16
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0231_241e4c9c.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        45,
+        45
+      ],
+      "labeled_cells": [
+        32,
+        32
+      ]
+    },
+    "tatqa_0232_c107d7d9.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        16,
+        16
+      ],
+      "labeled_cells": [
+        8,
+        8
+      ]
+    },
+    "tatqa_0234_e9d3bb25.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        35,
+        35
+      ],
+      "labeled_cells": [
+        14,
+        14
+      ]
+    },
+    "tatqa_0239_abba843f.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        3,
+        4
+      ],
+      "cells": [
+        39,
+        39
+      ],
+      "labeled_cells": [
+        28,
+        28
+      ]
+    },
+    "tatqa_0241_dff0ca31.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        1,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        15,
+        15
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0243_6cff0af2.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        2,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        39,
+        39
+      ],
+      "labeled_cells": [
+        24,
+        24
+      ]
+    },
+    "tatqa_0244_b7650647.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        2,
+        3
+      ],
+      "cells": [
+        36,
+        36
+      ],
+      "labeled_cells": [
+        5,
+        5
+      ]
+    },
+    "tatqa_0246_9b0abd12.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        38,
+        38
+      ],
+      "labeled_cells": [
+        12,
+        12
+      ]
+    },
+    "tatqa_0248_69d42a72.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        28,
+        28
+      ],
+      "labeled_cells": [
+        8,
+        8
+      ]
+    },
+    "tatqa_0249_02913daf.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        13,
+        13
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        32,
+        32
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "tatqa_0250_a65ebf76.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        12,
+        12
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        18,
+        18
+      ],
+      "labeled_cells": [
+        5,
+        5
+      ]
+    },
+    "tatqa_0251_fdc2dbb8.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        7,
+        7
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        18,
+        18
+      ],
+      "labeled_cells": [
+        5,
+        5
+      ]
+    },
+    "tatqa_0253_98db5a3a.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        18,
+        18
+      ],
+      "paragraphs": [
+        8,
+        9
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        75,
+        75
+      ],
+      "labeled_cells": [
+        26,
+        26
+      ]
+    },
+    "tatqa_0255_a98c60cd.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        9,
+        9
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        15,
+        15
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0256_861ad987.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        13,
+        13
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        32,
+        32
+      ],
+      "labeled_cells": [
+        16,
+        16
+      ]
+    },
+    "tatqa_0257_708fa58a.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        17,
+        17
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0258_03ef04b2.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        7,
+        7
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        26,
+        26
+      ],
+      "labeled_cells": [
+        7,
+        7
+      ]
+    },
+    "tatqa_0259_3b51990b.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        3,
+        3
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        31,
+        31
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0260_d8d662b8.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        5,
+        5
+      ]
+    },
+    "tatqa_0262_21a432eb.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        15,
+        15
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        66,
+        66
+      ],
+      "labeled_cells": [
+        20,
+        20
+      ]
+    },
+    "tatqa_0264_2a704bb9.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        11,
+        11
+      ],
+      "paragraphs": [
+        7,
+        7
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        28,
+        28
+      ],
+      "labeled_cells": [
+        14,
+        14
+      ]
+    },
+    "tatqa_0267_1aef0c1f.pdf": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        4,
+        4
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        20,
+        20
+      ],
+      "labeled_cells": [
+        4,
+        4
+      ]
+    },
+    "tatqa_0272_62d958c0.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        5,
+        5
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        16,
+        16
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0273_2962bec4.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        5,
+        5
+      ],
+      "paragraphs": [
+        8,
+        8
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        19,
+        19
+      ],
+      "labeled_cells": [
+        3,
+        3
+      ]
+    },
+    "tatqa_0274_bee68d71.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        6,
+        6
+      ],
+      "paragraphs": [
+        3,
+        4
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        18,
+        18
+      ],
+      "labeled_cells": [
+        10,
+        10
+      ]
+    },
+    "tatqa_0275_981e181b.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        12,
+        12
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        35,
+        35
+      ],
+      "labeled_cells": [
+        7,
+        7
+      ]
+    },
+    "tatqa_0276_7a9fdd23.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        8,
+        8
+      ],
+      "paragraphs": [
+        2,
+        2
+      ],
+      "answer_strings": [
+        4,
+        4
+      ],
+      "cells": [
+        21,
+        21
+      ],
+      "labeled_cells": [
+        6,
+        6
+      ]
+    },
+    "tatqa_0277_8db2d2a5.docx": {
+      "exact_grid": [
+        1,
+        1
+      ],
+      "first_row": [
+        1,
+        1
+      ],
+      "rows": [
+        9,
+        9
+      ],
+      "paragraphs": [
+        6,
+        6
+      ],
+      "answer_strings": [
+        3,
+        3
+      ],
+      "cells": [
+        24,
+        24
+      ],
+      "labeled_cells": [
+        0,
+        0
+      ]
+    },
+    "cuad-008f7def54b9.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        7,
+        7
+      ],
+      "del_precision": [
+        7,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        9,
+        10
+      ]
+    },
+    "cuad-00e0c7a0877e.docx": {
+      "ins_recall": [
+        4,
+        4
+      ],
+      "ins_precision": [
+        4,
+        4
+      ],
+      "del_recall": [
+        3,
+        3
+      ],
+      "del_precision": [
+        3,
+        3
+      ],
+      "changes_recall": [
+        5,
+        5
+      ],
+      "changes_precision": [
+        5,
+        5
+      ],
+      "revisions_recall": [
+        7,
+        7
+      ],
+      "revisions_precision": [
+        7,
+        7
+      ],
+      "live_edits": [
+        5,
+        5
+      ]
+    },
+    "cuad-02d043ec3ad2.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        6,
+        7
+      ],
+      "del_precision": [
+        6,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        5,
+        10
+      ]
+    },
+    "cuad-0667f7c262c1.docx": {
+      "ins_recall": [
+        5,
+        5
+      ],
+      "ins_precision": [
+        5,
+        5
+      ],
+      "del_recall": [
+        5,
+        5
+      ],
+      "del_precision": [
+        5,
+        5
+      ],
+      "changes_recall": [
+        8,
+        8
+      ],
+      "changes_precision": [
+        8,
+        8
+      ],
+      "revisions_recall": [
+        10,
+        10
+      ],
+      "revisions_precision": [
+        10,
+        10
+      ],
+      "live_edits": [
+        8,
+        8
+      ]
+    },
+    "cuad-09bebb14eb90.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        6,
+        6
+      ],
+      "del_precision": [
+        6,
+        6
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        13,
+        13
+      ],
+      "revisions_precision": [
+        13,
+        13
+      ],
+      "live_edits": [
+        10,
+        10
+      ]
+    },
+    "cuad-09c2bd40f5d4.docx": {
+      "ins_recall": [
+        6,
+        6
+      ],
+      "ins_precision": [
+        6,
+        6
+      ],
+      "del_recall": [
+        8,
+        8
+      ],
+      "del_precision": [
+        8,
+        8
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        10,
+        10
+      ]
+    },
+    "cuad-10123f9dd9ef.docx": {
+      "ins_recall": [
+        8,
+        8
+      ],
+      "ins_precision": [
+        8,
+        8
+      ],
+      "del_recall": [
+        6,
+        6
+      ],
+      "del_precision": [
+        6,
+        6
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        10,
+        10
+      ]
+    },
+    "cuad-11558902190e.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        6,
+        7
+      ],
+      "del_precision": [
+        6,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        7,
+        10
+      ]
+    },
+    "cuad-1295b04db7d8.docx": {
+      "ins_recall": [
+        6,
+        6
+      ],
+      "ins_precision": [
+        6,
+        6
+      ],
+      "del_recall": [
+        8,
+        8
+      ],
+      "del_precision": [
+        8,
+        8
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        9,
+        10
+      ]
+    },
+    "cuad-1460e033ee0e.docx": {
+      "ins_recall": [
+        6,
+        6
+      ],
+      "ins_precision": [
+        6,
+        6
+      ],
+      "del_recall": [
+        8,
+        8
+      ],
+      "del_precision": [
+        8,
+        8
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        10,
+        10
+      ]
+    },
+    "cuad-188837957586.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        7,
+        7
+      ],
+      "del_precision": [
+        7,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        10,
+        10
+      ]
+    },
+    "cuad-19997b1fd748.docx": {
+      "ins_recall": [
+        8,
+        8
+      ],
+      "ins_precision": [
+        8,
+        8
+      ],
+      "del_recall": [
+        7,
+        7
+      ],
+      "del_precision": [
+        7,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        15,
+        15
+      ],
+      "revisions_precision": [
+        15,
+        15
+      ],
+      "live_edits": [
+        9,
+        10
+      ]
+    },
+    "cuad-1bd6afda83d1.docx": {
+      "ins_recall": [
+        4,
+        4
+      ],
+      "ins_precision": [
+        4,
+        4
+      ],
+      "del_recall": [
+        5,
+        5
+      ],
+      "del_precision": [
+        5,
+        5
+      ],
+      "changes_recall": [
+        6,
+        6
+      ],
+      "changes_precision": [
+        6,
+        6
+      ],
+      "revisions_recall": [
+        9,
+        9
+      ],
+      "revisions_precision": [
+        9,
+        9
+      ],
+      "live_edits": [
+        6,
+        6
+      ]
+    },
+    "cuad-20fc9465057b.docx": {
+      "ins_recall": [
+        4,
+        4
+      ],
+      "ins_precision": [
+        4,
+        4
+      ],
+      "del_recall": [
+        9,
+        10
+      ],
+      "del_precision": [
+        9,
+        10
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        9,
+        10
+      ]
+    },
+    "cuad-22bf5f270d80.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        7,
+        7
+      ],
+      "del_precision": [
+        7,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        6,
+        10
+      ]
+    },
+    "cuad-244431c03ec9.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        8,
+        8
+      ],
+      "del_precision": [
+        8,
+        8
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        15,
+        15
+      ],
+      "revisions_precision": [
+        15,
+        15
+      ],
+      "live_edits": [
+        10,
+        10
+      ]
+    },
+    "cuad-2d39357b1600.docx": {
+      "ins_recall": [
+        6,
+        6
+      ],
+      "ins_precision": [
+        6,
+        6
+      ],
+      "del_recall": [
+        6,
+        6
+      ],
+      "del_precision": [
+        6,
+        6
+      ],
+      "changes_recall": [
+        8,
+        8
+      ],
+      "changes_precision": [
+        8,
+        8
+      ],
+      "revisions_recall": [
+        12,
+        12
+      ],
+      "revisions_precision": [
+        12,
+        12
+      ],
+      "live_edits": [
+        6,
+        8
+      ]
+    },
+    "cuad-303fb6bc7259.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        7,
+        7
+      ],
+      "del_precision": [
+        7,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        9,
+        10
+      ]
+    },
+    "cuad-34aa01d34bde.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        7,
+        7
+      ],
+      "del_precision": [
+        7,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        10,
+        10
+      ]
+    },
+    "cuad-372b2c82b333.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        7,
+        7
+      ],
+      "del_precision": [
+        7,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        9,
+        10
+      ]
+    },
+    "cuad-3816e40deb2b.docx": {
+      "ins_recall": [
+        4,
+        4
+      ],
+      "ins_precision": [
+        4,
+        4
+      ],
+      "del_recall": [
+        4,
+        4
+      ],
+      "del_precision": [
+        4,
+        4
+      ],
+      "changes_recall": [
+        7,
+        7
+      ],
+      "changes_precision": [
+        7,
+        7
+      ],
+      "revisions_recall": [
+        8,
+        8
+      ],
+      "revisions_precision": [
+        8,
+        8
+      ],
+      "live_edits": [
+        6,
+        7
+      ]
+    },
+    "cuad-384a4a262a52.docx": {
+      "ins_recall": [
+        6,
+        6
+      ],
+      "ins_precision": [
+        6,
+        6
+      ],
+      "del_recall": [
+        8,
+        8
+      ],
+      "del_precision": [
+        8,
+        8
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        10,
+        10
+      ]
+    },
+    "cuad-3a341a04a22f.docx": {
+      "ins_recall": [
+        8,
+        8
+      ],
+      "ins_precision": [
+        8,
+        8
+      ],
+      "del_recall": [
+        6,
+        6
+      ],
+      "del_precision": [
+        6,
+        6
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        10,
+        10
+      ]
+    },
+    "cuad-3a8af2b3f318.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        7,
+        7
+      ],
+      "del_precision": [
+        7,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        8,
+        10
+      ]
+    },
+    "cuad-3d45d712075d.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        6,
+        7
+      ],
+      "del_precision": [
+        6,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        4,
+        10
+      ]
+    },
+    "cuad-3ded74492247.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        6,
+        7
+      ],
+      "del_precision": [
+        6,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        8,
+        10
+      ]
+    },
+    "cuad-3e004e91c97a.docx": {
+      "ins_recall": [
+        8,
+        8
+      ],
+      "ins_precision": [
+        8,
+        8
+      ],
+      "del_recall": [
+        6,
+        6
+      ],
+      "del_precision": [
+        6,
+        6
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        7,
+        10
+      ]
+    },
+    "cuad-3e157306bccf.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        6,
+        7
+      ],
+      "del_precision": [
+        6,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        7,
+        10
+      ]
+    },
+    "cuad-43ab152a17a1.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        7,
+        7
+      ],
+      "del_precision": [
+        7,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        10,
+        10
+      ]
+    },
+    "cuad-43f1872596fe.docx": {
+      "ins_recall": [
+        7,
+        7
+      ],
+      "ins_precision": [
+        7,
+        7
+      ],
+      "del_recall": [
+        6,
+        7
+      ],
+      "del_precision": [
+        6,
+        7
+      ],
+      "changes_recall": [
+        10,
+        10
+      ],
+      "changes_precision": [
+        10,
+        10
+      ],
+      "revisions_recall": [
+        14,
+        14
+      ],
+      "revisions_precision": [
+        14,
+        14
+      ],
+      "live_edits": [
+        8,
+        10
+      ]
+    }
+  },
+  "version": 1,
+  "selection": "171d56129c03e54a778d2570f7bd2bfb3d9d8eda35ff7b3a30970ac9f2ff4925",
+  "gold": "eabd50b831dd3c2dde83f45ca8900ad48f901f90ce46d699e4aa4242dd8972df",
+  "scorer": "b32b96720259bd2a25f8896941950ec65c88cca3473d24e1885510725d6619ff",
+  "builder": "5d1580e47e96435eb6f4fe623e40c1e95dbdb616ffb9b5c6389715964b625e59"
+}
