@@ -1,8 +1,14 @@
+import hashlib
+import json
 import tempfile
 import unittest
+from collections import Counter
 from pathlib import Path
 
+from benchmark import sidecar_errors
 from scoring import evaluate, finance, norm, redline
+
+ROOT = Path(__file__).resolve().parent
 
 
 class BenchmarkTests(unittest.TestCase):
@@ -47,6 +53,42 @@ class BenchmarkTests(unittest.TestCase):
         self.assertEqual(scores["revisions_recall"], [1, 2])
         wrong = dict(revisions=[dict(r, author="C") for r in item["revisions"]])
         self.assertEqual(redline(item, raw, wrong)["revisions_recall"], [0, 2])
+
+    def test_malformed_sidecars_are_named(self):
+        gold = {f"cuad-{n}.docx": dict(track="redline") for n in "abcde"}
+        gold["legal-001.pdf"] = dict(track="legal")
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            sidecars = {
+                "a": {"changes": [{"before": "", "after": "60", "extra": 1}]},
+                "b": [],
+                "c": {"changes": [{"before": None, "after": "60"}]},
+                "d": {"revisions": [{"kind": "ins", "text": "60"}]},
+                "e": "{",
+            }
+            for key, value in sidecars.items():
+                text = value if isinstance(value, str) else json.dumps(value)
+                (folder / f"cuad-{key}.docx.json").write_text(text, encoding="utf-8")
+            (folder / "legal-001.pdf.json").write_text("not checked")
+            errors = sidecar_errors(gold, folder)
+        self.assertEqual([e.split(":")[0] for e in errors],
+                         ["cuad-b.docx.json", "cuad-c.docx.json", "cuad-d.docx.json", "cuad-e.docx.json"])
+        self.assertIn("changes[0] needs string fields before", errors[1])
+        self.assertIn("revisions[0] needs string fields author", errors[2])
+
+    def test_published_scorecard_is_consistent(self):
+        report = json.loads((ROOT / "results" / "truemarkdown.json").read_text(encoding="utf-8"))
+        scorer = hashlib.sha256((ROOT / "scoring.py").read_bytes()).hexdigest()
+        self.assertEqual(scorer, report["scorer"], "scoring.py changed; v1 results no longer apply")
+        totals = {}
+        for name, scores in report["documents"].items():
+            track = ("legal" if name.startswith("legal-") else "redline" if name.startswith("cuad-")
+                     else "finance" + Path(name).suffix)
+            for metric, (hit, total) in scores.items():
+                counts = totals.setdefault(track, {}).setdefault(metric, Counter())
+                counts.update(hits=hit, total=total)
+        rebuilt = {t: {m: [c["hits"], c["total"]] for m, c in ms.items()} for t, ms in totals.items()}
+        self.assertEqual(rebuilt, report["summary"])
 
 
 if __name__ == "__main__":

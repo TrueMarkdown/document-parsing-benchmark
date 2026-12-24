@@ -10,6 +10,8 @@ Preparation verifies the two annotation files and every original PDF by SHA-256,
 
 Missing Markdown is empty text. Missing structured output yields no predicted records. Invalid JSON, invalid UTF-8 and malformed required record fields are errors. Do not round a non-perfect count to a claim of perfection.
 
+Toolkit 1.0.1 changes only `benchmark.py`: it stops on Python older than 3.10 and lists every malformed structured-change file before scoring. `scoring.py`, the selection and the gold are unchanged, so a 1.0.1 report matches the v1 reference run in every count and fingerprint except `builder`.
+
 ## Legal
 
 Normalize Unicode to NFC and collapse whitespace throughout the benchmark. Legal comparisons preserve case and punctuation; they search the raw Markdown with word boundaries at alphanumeric ends. Formatting inserted inside an answer can break a match. `any_span` needs one annotated answer, `all_spans` every distinct answer, and `all_questions_any` at least one per question across the whole document. Presence does not establish clause location or interpretation.

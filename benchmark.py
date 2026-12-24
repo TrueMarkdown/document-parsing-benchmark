@@ -5,9 +5,14 @@ import html
 import json
 from pathlib import Path
 import re
+import sys
 from urllib.parse import quote
 from urllib.request import urlopen
 from xml.sax.saxutils import escape
+
+if sys.version_info < (3, 10):
+    sys.exit("Document Parsing Benchmark needs Python 3.12 (scoring needs at least 3.10). "
+             f"This is Python {sys.version.split()[0]}.")
 
 from scoring import evaluate, norm
 
@@ -177,6 +182,38 @@ def prepare(rows, root):
     print(f"Prepared {len(gold)} inputs in {folder}")
 
 
+SIDECAR_FIELDS = {"changes": ("before", "after"), "revisions": ("kind", "text", "author")}
+
+
+def sidecar_errors(gold, folder):
+    """Describe malformed structured-change sidecars before scoring, naming each file."""
+    errors = []
+    for name, item in gold.items():
+        path = folder / (name + ".json")
+        if item["track"] != "redline" or not path.is_file():
+            continue
+        try:
+            data = json.loads(path.read_bytes())
+        except (UnicodeDecodeError, json.JSONDecodeError) as error:
+            errors.append(f"{path.name}: invalid UTF-8 JSON ({error})")
+            continue
+        if not isinstance(data, dict):
+            errors.append(f"{path.name}: top level must be an object with optional "
+                          "'changes' and 'revisions' arrays")
+            continue
+        for key, fields in SIDECAR_FIELDS.items():
+            rows = data.get(key, [])
+            if not isinstance(rows, list):
+                errors.append(f"{path.name}: '{key}' must be an array")
+                continue
+            for index, row in enumerate(rows):
+                bad = [f for f in fields if not isinstance(row, dict) or not isinstance(row.get(f), str)]
+                if bad:
+                    errors.append(f"{path.name}: {key}[{index}] needs string fields "
+                                  f"{', '.join(bad)} (use \"\" for an absent side)")
+    return errors
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="action", required=True)
@@ -192,6 +229,9 @@ def main():
         gold = json.loads(raw)
         if digest(raw) != GOLD_SHA256 or list(gold) != [r["file"] for r in rows] or not args.input.is_dir():
             parser.error("Check --input directory and rerun prepare for this selection.")
+        errors = sidecar_errors(gold, args.input)
+        if errors:
+            sys.exit("Malformed structured-change files:\n  " + "\n  ".join(errors))
         result = evaluate(gold, args.input)
         result.update(version=1, selection=digest(CATALOG.read_bytes()), gold=digest(raw),
                       scorer=digest(Path("scoring.py").read_bytes()),
